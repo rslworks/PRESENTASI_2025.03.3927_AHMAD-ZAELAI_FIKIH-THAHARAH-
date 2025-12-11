@@ -1,0 +1,2139 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fiqh Thaharah - Interactive Presentation</title>
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700&family=Noto+Kufi+Arabic:wght@400;700;900&family=Noto+Naskh+Arabic:wght@400;500;700&display=swap" rel="stylesheet">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'primary': '#0f4c81', /* Classic Blue */
+                        'primary-dark': '#0a355c',
+                        'footer-dark': '#0e3a53', 
+                        'secondary': '#f8f9fa',
+                        'accent': '#d4af37', /* Gold-ish */
+                        'dark-text': '#1a202c',
+                    },
+                    fontFamily: {
+                        'kufi': ['"Noto Kufi Arabic"', 'sans-serif'],
+                        'naskh': ['"Noto Naskh Arabic"', 'serif'],
+                        'montserrat': ['"Montserrat"', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+
+    <!-- Custom Styles -->
+    <style>
+        html.lenis, html.lenis body { height: auto; }
+        .lenis.lenis-smooth { scroll-behavior: auto !important; }
+        .lenis.lenis-smooth [data-lenis-prevent] { overscroll-behavior: contain; }
+        .lenis.lenis-stopped { overflow: hidden; }
+        .lenis.lenis-scrolling iframe { pointer-events: none; }
+        .text-shadow { text-shadow: 0 4px 6px rgba(0,0,0,0.5); }
+        ::-webkit-scrollbar { width: 8px; }
+        ::-webkit-scrollbar-track { background: #f1f1f1; }
+        ::-webkit-scrollbar-thumb { background: #888; border-radius: 4px; }
+        ::-webkit-scrollbar-thumb:hover { background: #555; }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-800 overflow-x-hidden selection:bg-primary selection:text-white">
+
+    <!-- HERO SECTION -->
+    <section class="relative h-screen w-full overflow-hidden flex items-center justify-center section-hero">
+        <div class="absolute inset-0 z-0">
+            <img src="https://images.pexels.com/photos/3857215/pexels-photo-3857215.jpeg" 
+                 alt="Ocean Water" 
+                 class="w-full h-full object-cover scale-110 hero-bg transition-transform duration-[10s]">
+            <div class="absolute inset-0 bg-teal-900/60 mix-blend-multiply"></div>
+            <div class="absolute inset-0 bg-black/30"></div>
+        </div>
+        <div class="relative z-10 text-center text-white px-4">
+            <p class="font-montserrat text-sm tracking-[0.3em] mb-4 uppercase opacity-0 hero-anim font-bold">Artgroup Presents</p>
+            <h1 class="font-kufi font-black text-6xl md:text-8xl lg:text-9xl mb-6 text-shadow opacity-0 hero-anim leading-tight">
+                فقه الطهارة
+            </h1>
+            <div class="w-24 h-1 bg-white mx-auto rounded-full opacity-0 hero-anim"></div>
+        </div>
+    </section>
+
+    <!-- PROFILE SECTION -->
+    <section class="min-h-screen flex flex-col items-center justify-center bg-white py-20 section-profile">
+        <div class="container mx-auto px-6 text-center">
+            <div class="relative w-48 h-48 md:w-64 md:h-64 mx-auto mb-10 group cursor-pointer profile-image-anim opacity-0 translate-y-10">
+                <div class="absolute inset-0 rounded-full bg-gradient-to-tr from-blue-200 to-pink-200 blur-xl opacity-50 group-hover:opacity-80 transition duration-500"></div>
+                <div class="relative w-full h-full rounded-full overflow-hidden border-4 border-white shadow-2xl">
+                    <img src="https://images.pexels.com/photos/4552240/pexels-photo-4552240.jpeg" 
+                         alt="Profile" class="w-full h-full object-cover transform transition duration-700 group-hover:scale-110">
+                </div>
+            </div>
+            <h2 class="font-kufi font-bold text-6xl md:text-8xl text-gray-800 mb-6 profile-text-anim opacity-0 translate-y-10">
+                أحمد زيلعي
+            </h2>
+            <p class="font-montserrat text-3xl md:text-4xl tracking-widest text-gray-400 profile-text-anim opacity-0 translate-y-10">
+                2025.03.3927
+            </p>
+        </div>
+    </section>
+
+    <!-- ######################################################## -->
+    <!-- CHAPTER 1: WUDHU -->
+    <!-- ######################################################## -->
+
+    <!-- CHAPTER OPENING 1 -->
+    <section class="relative h-screen w-full flex items-center justify-center overflow-hidden section-chapter">
+        <div class="absolute inset-0 z-0">
+            <img src="https://images.pexels.com/photos/34098887/pexels-photo-34098887.jpeg" 
+                 alt="Chapter Cover" 
+                 class="w-full h-full object-cover filter sepia-[0.3] brightness-75 chapter-bg">
+            <div class="absolute inset-0 bg-amber-900/40 mix-blend-multiply"></div>
+        </div>
+        <div class="relative z-10 text-center px-4">
+            <h2 class="font-kufi font-bold text-5xl md:text-7xl lg:text-8xl text-white drop-shadow-lg chapter-title opacity-0 scale-90">
+                معرفة فعل الوضوء
+            </h2>
+            <div class="mt-6 w-1/3 mx-auto border-b border-white/50 chapter-line w-0"></div>
+        </div>
+    </section>
+
+    <!-- MAS'ALAH 1: NIYYAH -->
+    <section class="min-h-screen bg-gray-50 py-24 flex items-center section-masalah">
+        <div class="container mx-auto px-6 lg:px-12">
+            <div class="mb-12 border-r-8 border-primary pr-8 masalah-header opacity-0 translate-x-10">
+                <h3 class="font-kufi font-bold text-4xl md:text-6xl text-primary leading-tight">
+                    مسألة (١) هل النية شرط في صحة الوضوء
+                </h3>
+            </div>
+            <div class="flex flex-col lg:flex-row gap-8 lg:gap-12 items-start">
+                <div class="w-full lg:w-[60%] space-y-10 order-2 lg:order-1">
+                    <div class="bg-white rounded-3xl p-10 shadow-lg border border-gray-100 masalah-card opacity-0 translate-y-10">
+                        <h4 class="font-kufi font-bold text-3xl md:text-4xl text-primary mb-8 border-b-2 pb-3 inline-block">الأقوال ونسبتها:</h4>
+                        <div class="font-naskh text-2xl md:text-3xl text-gray-700 leading-[4.5rem] space-y-8">
+                            <p><span class="font-bold text-gray-900">القول ١:</span> النية شرط لصحة الوضوء وهو قول مالك والشافعي وأحمد وأبي ثور وداود.</p>
+                            <p><span class="font-bold text-gray-900">القول ٢:</span> النية ليست شرطا لصحة الوضوء وهو قول أبو حنيفة والثوري.</p>
+                        </div>
+                    </div>
+                    <div class="bg-white rounded-3xl p-10 shadow-lg border border-gray-100 masalah-card opacity-0 translate-y-10">
+                        <h4 class="font-kufi font-bold text-3xl md:text-4xl text-primary mb-8 border-b-2 pb-3 inline-block">الأدلة:</h4>
+                        <div class="font-naskh text-2xl md:text-3xl text-gray-700 leading-[4.5rem] space-y-8">
+                            <div class="flex items-start gap-4">
+                                <span class="text-accent mt-2 text-3xl">✦</span>
+                                <p><span class="font-bold text-gray-900">القول ١:</span> الوضوء عبادة محضة مفتقرة إلى نية كالصلاة والنية شرط لصحة العبادة لقوله تعالى ﴿وَمَا أُمِرُوا إِلَّا لِيَعْبُدُوا اللَّهَ مُخْلِصِينَ لَهُ الدِّينَ﴾.</p>
+                            </div>
+                            <div class="flex items-start gap-4">
+                                <span class="text-accent mt-2 text-3xl">✦</span>
+                                <p><span class="font-bold text-gray-900">القول ٢:</span> الوضوء عبادة معقولة المعنى كغسل النجاسة فهي غير مفتقرة إلى النية.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="w-full lg:w-[40%] order-1 lg:order-2 sticky top-10 masalah-image opacity-0 scale-95">
+                    <div class="bg-white p-3 rounded-[2.5rem] shadow-2xl rotate-1 hover:rotate-0 transition-transform duration-500">
+                        <div class="relative overflow-hidden rounded-[2rem] aspect-[4/5] group">
+                            <img src="https://images.pexels.com/photos/28893251/pexels-photo-28893251.jpeg" alt="Niyyah" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
+                            <div class="absolute inset-0 bg-gradient-to-t from-black/40 to-transparent opacity-60"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SUMMARY 1: NIYYAH -->
+    <section class="min-h-screen flex items-center justify-center bg-gray-100 py-20 section-summary">
+        <div class="container mx-auto px-6">
+            <div class="bg-white rounded-[3rem] shadow-2xl overflow-hidden max-w-7xl mx-auto flex flex-col md:flex-row relative">
+                <div class="w-full md:w-1/2 h-96 md:h-auto relative overflow-hidden summary-img-wrapper">
+                    <img src="https://images.pexels.com/photos/25338496/pexels-photo-25338496.jpeg" alt="Summary 1" class="absolute inset-0 w-full h-full object-cover summary-img">
+                    <div class="absolute inset-0 bg-primary/10 mix-blend-multiply"></div>
+                </div>
+                <div class="w-full md:w-1/2 p-10 md:p-16 flex flex-col justify-center summary-content">
+                    <h2 class="font-kufi font-bold text-5xl md:text-6xl text-primary mb-10 relative inline-block leading-tight">
+                        خلاصة المسألة
+                        <span class="absolute -bottom-4 right-0 w-32 h-2 bg-accent rounded-full"></span>
+                    </h2>
+                    <p class="font-naskh text-3xl md:text-4xl leading-[5rem] text-gray-600 text-right">
+                        سبب الخلاف هو تردد الوضوء بين أن يكون عبادة محضة وبين أن يكون عبادة معقولة المعنى، والراجح هو <span class="font-bold text-gray-900">القول ١</span> بأن النية شرط لصحة الوضوء لأن الوضوء أقرب شبها بالعبادة منه إلى النظافة.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- MAS'ALAH 19: MUWALAH -->
+    <section class="min-h-screen bg-gray-50 py-24 flex items-center section-masalah">
+        <div class="container mx-auto px-6 lg:px-12">
+            <div class="mb-12 border-r-8 border-primary pr-8 masalah-header opacity-0 translate-x-10">
+                <h3 class="font-kufi font-bold text-4xl md:text-6xl text-primary leading-tight">
+                    مسألة (١٩) حكم الموالاة في أفعال الوضوء
+                </h3>
+            </div>
+            <div class="flex flex-col lg:flex-row gap-8 lg:gap-12 items-start">
+                <div class="w-full lg:w-[60%] space-y-10 order-2 lg:order-1">
+                    <div class="bg-white rounded-3xl p-10 shadow-lg border border-gray-100 masalah-card opacity-0 translate-y-10">
+                        <h4 class="font-kufi font-bold text-3xl md:text-4xl text-primary mb-8 border-b-2 pb-3 inline-block">الأقوال ونسبتها:</h4>
+                        <div class="font-naskh text-2xl md:text-3xl text-gray-700 leading-[4.5rem] space-y-8">
+                            <p><span class="font-bold text-gray-900">القول ١:</span> الموالاة فرض في الوضوء وهو قول أحمد ومالك.</p>
+                            <p><span class="font-bold text-gray-900">القول ٢:</span> الموالاة ليست من واجبات الوضوء وهو قول أبو حنيفة والشافعي.</p>
+                        </div>
+                    </div>
+                    <div class="bg-white rounded-3xl p-10 shadow-lg border border-gray-100 masalah-card opacity-0 translate-y-10">
+                        <h4 class="font-kufi font-bold text-3xl md:text-4xl text-primary mb-8 border-b-2 pb-3 inline-block">الأدلة:</h4>
+                        <div class="font-naskh text-2xl md:text-3xl text-gray-700 leading-[4.5rem] space-y-8">
+                            <div class="flex items-start gap-4">
+                                <span class="text-accent mt-2 text-3xl">✦</span>
+                                <p><span class="font-bold text-gray-900">القول ١:</span> لم يترك الموالاة في الوضوء فدل على وجوبها وعليه يحمل إجمال الآية.</p>
+                            </div>
+                            <div class="flex items-start gap-4">
+                                <span class="text-accent mt-2 text-3xl">✦</span>
+                                <p><span class="font-bold text-gray-900">القول ٢:</span> قوله تعالى ﴿إِذَا قُمْتُمْ إِلَى الصَّلَاةِ فَاغْسِلُوا وُجُوهَكُمْ وَأَيْدِيَكُمْ﴾ الواو للعطف وتقتضي التراخي.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="w-full lg:w-[40%] order-1 lg:order-2 sticky top-10 masalah-image opacity-0 scale-95">
+                    <div class="bg-white p-3 rounded-[2.5rem] shadow-2xl rotate-1 hover:rotate-0 transition-transform duration-500">
+                        <div class="relative overflow-hidden rounded-[2rem] aspect-[4/5] group">
+                            <img src="https://images.pexels.com/photos/17133242/pexels-photo-17133242.jpeg" alt="Muwalah" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
+                            <div class="absolute inset-0 bg-gradient-to-t from-black/40 to-transparent opacity-60"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SUMMARY 19: MUWALAH -->
+    <section class="min-h-screen flex items-center justify-center bg-gray-100 py-20 section-summary">
+        <div class="container mx-auto px-6">
+            <div class="bg-white rounded-[3rem] shadow-2xl overflow-hidden max-w-7xl mx-auto flex flex-col md:flex-row relative">
+                <div class="w-full md:w-1/2 h-96 md:h-auto relative overflow-hidden summary-img-wrapper">
+                    <img src="https://images.pexels.com/photos/32657148/pexels-photo-32657148.jpeg" alt="Summary 19" class="absolute inset-0 w-full h-full object-cover summary-img">
+                    <div class="absolute inset-0 bg-primary/10 mix-blend-multiply"></div>
+                </div>
+                <div class="w-full md:w-1/2 p-10 md:p-16 flex flex-col justify-center summary-content">
+                    <h2 class="font-kufi font-bold text-5xl md:text-6xl text-primary mb-10 relative inline-block leading-tight">
+                        خلاصة المسألة
+                        <span class="absolute -bottom-4 right-0 w-32 h-2 bg-accent rounded-full"></span>
+                    </h2>
+                    <p class="font-naskh text-3xl md:text-4xl leading-[5rem] text-gray-600 text-right">
+                        سبب الخلاف هو الاشتراك في الواو في آية الوضوء هل يعطف بها الأشياء المتتابعة أم يعطف بها الأشياء المتراخية وهل يحمل فعله صلى الله عليه وسلم على الوجوب أو الندب، والراجح هو <span class="font-bold text-gray-900">القول ١</span> بأن الموالاة فرض لأن إجمال الآية يفسره مداومته صلى الله عليه وسلم على الموالاة.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- MAS'ALAH 21: KHUFFAIN -->
+    <section class="min-h-screen bg-gray-50 py-24 flex items-center section-masalah">
+        <div class="container mx-auto px-6 lg:px-12">
+            <div class="mb-12 border-r-8 border-primary pr-8 masalah-header opacity-0 translate-x-10">
+                <h3 class="font-kufi font-bold text-4xl md:text-6xl text-primary leading-tight">
+                    مسألة (٢١) حكم المسح على الخفين
+                </h3>
+            </div>
+            <div class="flex flex-col lg:flex-row gap-8 lg:gap-12 items-start">
+                <div class="w-full lg:w-[60%] space-y-10 order-2 lg:order-1">
+                    <div class="bg-white rounded-3xl p-10 shadow-lg border border-gray-100 masalah-card opacity-0 translate-y-10">
+                        <h4 class="font-kufi font-bold text-3xl md:text-4xl text-primary mb-8 border-b-2 pb-3 inline-block">الأقوال ونسبتها:</h4>
+                        <div class="font-naskh text-2xl md:text-3xl text-gray-700 leading-[4.5rem] space-y-8">
+                            <p><span class="font-bold text-gray-900">القول ١:</span> مسح الخف جائز بإطلاق وهو قول جمهور الفقهاء.</p>
+                            <p><span class="font-bold text-gray-900">القول ٢:</span> المسح على الخف في السفر يجوز دون الحضر وهو رواية عن مالك.</p>
+                            <p><span class="font-bold text-gray-900">القول ٣:</span> لا يجوز المسح على الخف مطلقا وهو رواية عن مالك أنكرها أكثر المالكية.</p>
+                        </div>
+                    </div>
+                    <div class="bg-white rounded-3xl p-10 shadow-lg border border-gray-100 masalah-card opacity-0 translate-y-10">
+                        <h4 class="font-kufi font-bold text-3xl md:text-4xl text-primary mb-8 border-b-2 pb-3 inline-block">الأدلة:</h4>
+                        <div class="font-naskh text-2xl md:text-3xl text-gray-700 leading-[4.5rem] space-y-8">
+                            <div class="flex items-start gap-4">
+                                <span class="text-accent mt-2 text-3xl">✦</span>
+                                <p><span class="font-bold text-gray-900">القول ١:</span> حديث جرير أنه رأى النبي صلى الله عليه وسلم يمسح على الخفين فقيل له إنما ذلك قبل نزول المائدة فقال ما أسلمت إلا بعد نزول المائدة.</p>
+                            </div>
+                            <div class="flex items-start gap-4">
+                                <span class="text-accent mt-2 text-3xl">✦</span>
+                                <p><span class="font-bold text-gray-900">القول ٢:</span> أكثر الآثار الصحاح الواردة في مسحه صلى الله عليه وسلم إنما كانت في السفر.</p>
+                            </div>
+                            <div class="flex items-start gap-4">
+                                <span class="text-accent mt-2 text-3xl">✦</span>
+                                <p><span class="font-bold text-gray-900">القول ٣:</span> عموم آية الوضوء ﴿فَاغْسِلُوا وُجُوهَكُمْ وَأَيْدِيَكُمْ إِلَى الْمَرَافِقِ وَامْسَحُوا بِرُءُوسِكُمْ وَأَرْجُلَكُمْ إِلَى الْكَعْبَيْنِ﴾.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="w-full lg:w-[40%] order-1 lg:order-2 sticky top-10 masalah-image opacity-0 scale-95">
+                    <div class="bg-white p-3 rounded-[2.5rem] shadow-2xl rotate-1 hover:rotate-0 transition-transform duration-500">
+                        <div class="relative overflow-hidden rounded-[2rem] aspect-[4/5] group">
+                            <img src="https://images.pexels.com/photos/22670332/pexels-photo-22670332.jpeg" alt="Khuffain" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
+                            <div class="absolute inset-0 bg-gradient-to-t from-black/40 to-transparent opacity-60"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SUMMARY 21: KHUFFAIN -->
+    <section class="min-h-screen flex items-center justify-center bg-gray-100 py-20 section-summary">
+        <div class="container mx-auto px-6">
+            <div class="bg-white rounded-[3rem] shadow-2xl overflow-hidden max-w-7xl mx-auto flex flex-col md:flex-row relative">
+                <div class="w-full md:w-1/2 h-96 md:h-auto relative overflow-hidden summary-img-wrapper">
+                    <img src="https://images.pexels.com/photos/19915100/pexels-photo-19915100.jpeg" alt="Summary 21" class="absolute inset-0 w-full h-full object-cover summary-img">
+                    <div class="absolute inset-0 bg-primary/10 mix-blend-multiply"></div>
+                </div>
+                <div class="w-full md:w-1/2 p-10 md:p-16 flex flex-col justify-center summary-content">
+                    <h2 class="font-kufi font-bold text-5xl md:text-6xl text-primary mb-10 relative inline-block leading-tight">
+                        خلاصة المسألة
+                        <span class="absolute -bottom-4 right-0 w-32 h-2 bg-accent rounded-full"></span>
+                    </h2>
+                    <p class="font-naskh text-3xl md:text-4xl leading-[5rem] text-gray-600 text-right">
+                        سبب الخلاف هو ما يظن من معارضة آية الوضوء الوارد فيها الأمر بغسل الأرجل للآثار التي وردت في المسح مع تأخر آية الوضوء، والراجح هو <span class="font-bold text-gray-900">القول ١</span> بجواز المسح بإطلاق بل نقل ابن المنذر إجماع العلماء على جوازه.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ######################################################## -->
+    <!-- CHAPTER 2: FI AL-MIYAH (ABOUT WATER) -->
+    <!-- ######################################################## -->
+
+    <!-- CHAPTER 2 OPENING -->
+    <section class="relative h-screen w-full flex items-center justify-center overflow-hidden section-chapter">
+        <div class="absolute inset-0 z-0">
+            <img src="https://images.pexels.com/photos/1655166/pexels-photo-1655166.jpeg" 
+                 alt="Chapter 2 Cover" 
+                 class="w-full h-full object-cover filter sepia-[0.3] brightness-75 chapter-bg">
+            <div class="absolute inset-0 bg-amber-900/40 mix-blend-multiply"></div>
+        </div>
+        <div class="relative z-10 text-center px-4">
+            <h2 class="font-kufi font-bold text-5xl md:text-7xl lg:text-8xl text-white drop-shadow-lg chapter-title opacity-0 scale-90">
+                في المياه
+            </h2>
+            <div class="mt-6 w-1/3 mx-auto border-b border-white/50 chapter-line w-0"></div>
+        </div>
+    </section>
+
+    <!-- MAS'ALAH 30: SEA WATER -->
+    <section class="min-h-screen bg-gray-50 py-24 flex items-center section-masalah">
+        <div class="container mx-auto px-6 lg:px-12">
+            <div class="mb-12 border-r-8 border-primary pr-8 masalah-header opacity-0 translate-x-10">
+                <h3 class="font-kufi font-bold text-4xl md:text-6xl text-primary leading-tight">
+                    مسألة (٣٠) حكم التطهر بماء البحر
+                </h3>
+            </div>
+            <div class="flex flex-col lg:flex-row gap-8 lg:gap-12 items-start">
+                <div class="w-full lg:w-[60%] space-y-10 order-2 lg:order-1">
+                    <div class="bg-white rounded-3xl p-10 shadow-lg border border-gray-100 masalah-card opacity-0 translate-y-10">
+                        <h4 class="font-kufi font-bold text-3xl md:text-4xl text-primary mb-8 border-b-2 pb-3 inline-block">الأقوال ونسبتها:</h4>
+                        <div class="font-naskh text-2xl md:text-3xl text-gray-700 leading-[4.5rem] space-y-8">
+                            <p><span class="font-bold text-gray-900">القول ١:</span> يجوز التطهر بماء البحر وهو قول جمهور العلماء.</p>
+                            <p><span class="font-bold text-gray-900">القول ٢:</span> لا يجوز أو يكره التطهر بماء البحر وهو قول بعض الصحابة كابن عمر وعمرو بن العاص.</p>
+                        </div>
+                    </div>
+                    <div class="bg-white rounded-3xl p-10 shadow-lg border border-gray-100 masalah-card opacity-0 translate-y-10">
+                        <h4 class="font-kufi font-bold text-3xl md:text-4xl text-primary mb-8 border-b-2 pb-3 inline-block">الأدلة:</h4>
+                        <div class="font-naskh text-2xl md:text-3xl text-gray-700 leading-[4.5rem] space-y-8">
+                            <div class="flex items-start gap-4">
+                                <span class="text-accent mt-2 text-3xl">✦</span>
+                                <p><span class="font-bold text-gray-900">القول ١:</span> قوله صلى الله عليه وسلم في البحر: (هو الطهور ماؤه الحل ميتته).</p>
+                            </div>
+                            <div class="flex items-start gap-4">
+                                <span class="text-accent mt-2 text-3xl">✦</span>
+                                <p><span class="font-bold text-gray-900">القول ٢:</span> قال ابن عمر وابن عمرو بن العاص: (التيمم أعجب إلينا من ماء البحر).</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="w-full lg:w-[40%] order-1 lg:order-2 sticky top-10 masalah-image opacity-0 scale-95">
+                    <div class="bg-white p-3 rounded-[2.5rem] shadow-2xl rotate-1 hover:rotate-0 transition-transform duration-500">
+                        <div class="relative overflow-hidden rounded-[2rem] aspect-[4/5] group">
+                            <img src="https://images.pexels.com/photos/1001682/pexels-photo-1001682.jpeg" alt="Sea Water" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
+                            <div class="absolute inset-0 bg-gradient-to-t from-black/40 to-transparent opacity-60"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SUMMARY 30: SEA WATER -->
+    <section class="min-h-screen flex items-center justify-center bg-gray-100 py-20 section-summary">
+        <div class="container mx-auto px-6">
+            <div class="bg-white rounded-[3rem] shadow-2xl overflow-hidden max-w-7xl mx-auto flex flex-col md:flex-row relative">
+                <div class="w-full md:w-1/2 h-96 md:h-auto relative overflow-hidden summary-img-wrapper">
+                    <img src="https://images.pexels.com/photos/189349/pexels-photo-189349.jpeg" alt="Summary 30" class="absolute inset-0 w-full h-full object-cover summary-img">
+                    <div class="absolute inset-0 bg-primary/10 mix-blend-multiply"></div>
+                </div>
+                <div class="w-full md:w-1/2 p-10 md:p-16 flex flex-col justify-center summary-content">
+                    <h2 class="font-kufi font-bold text-5xl md:text-6xl text-primary mb-10 relative inline-block leading-tight">
+                        خلاصة المسألة
+                        <span class="absolute -bottom-4 right-0 w-32 h-2 bg-accent rounded-full"></span>
+                    </h2>
+                    <p class="font-naskh text-3xl md:text-4xl leading-[5rem] text-gray-600 text-right">
+                        سبب الخلاف في هذه المسألة هو تعارض ظواهر الآثار في هل ماء البحر يشمله اسم الماء المطلق أم لا وخفاء النص على المخالف، والراجح هو <span class="font-bold text-gray-900">القول ١</span> بجواز التطهر بماء البحر لأن الحديث نص في محل الخلاف.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- MAS'ALAH 32: WATER QUANTITY -->
+    <section class="min-h-screen bg-gray-50 py-24 flex items-center section-masalah">
+        <div class="container mx-auto px-6 lg:px-12">
+            <div class="mb-12 border-r-8 border-primary pr-8 masalah-header opacity-0 translate-x-10">
+                <h3 class="font-kufi font-bold text-4xl md:text-6xl text-primary leading-tight">
+                    مسألة (٣٢) حد القليل والكثير في الماء
+                </h3>
+            </div>
+            <div class="flex flex-col lg:flex-row gap-8 lg:gap-12 items-start">
+                <div class="w-full lg:w-[60%] space-y-10 order-2 lg:order-1">
+                    <div class="bg-white rounded-3xl p-10 shadow-lg border border-gray-100 masalah-card opacity-0 translate-y-10">
+                        <h4 class="font-kufi font-bold text-3xl md:text-4xl text-primary mb-8 border-b-2 pb-3 inline-block">الأقوال ونسبتها:</h4>
+                        <div class="font-naskh text-2xl md:text-3xl text-gray-700 leading-[4.5rem] space-y-8">
+                            <p><span class="font-bold text-gray-900">القول ١:</span> أن الماء القليل ما دون القلتين والكثير ما زاد على القلتين وهو قول الشافعي وأحمد.</p>
+                            <p><span class="font-bold text-gray-900">القول ٢:</span> أن القليل هو الذي إذا حرك آدمي أحد طرفيه سرت الحركة إلى الطرف الآخر والكثير ما لا تسري الحركة إلى الطرف الآخر وهو قول أبو حنيفة.</p>
+                        </div>
+                    </div>
+                    <div class="bg-white rounded-3xl p-10 shadow-lg border border-gray-100 masalah-card opacity-0 translate-y-10">
+                        <h4 class="font-kufi font-bold text-3xl md:text-4xl text-primary mb-8 border-b-2 pb-3 inline-block">الأدلة:</h4>
+                        <div class="font-naskh text-2xl md:text-3xl text-gray-700 leading-[4.5rem] space-y-8">
+                            <div class="flex items-start gap-4">
+                                <span class="text-accent mt-2 text-3xl">✦</span>
+                                <p><span class="font-bold text-gray-900">القول ١:</span> حديث ابن عمر رضي الله عنه سئل رسول الله صلى الله عليه وسلم عن الماء ينوبه من السباع والدواب فقال: (إذا كان الماء قلتين لم يحمل خبثا).</p>
+                            </div>
+                            <div class="flex items-start gap-4">
+                                <span class="text-accent mt-2 text-3xl">✦</span>
+                                <p><span class="font-bold text-gray-900">القول ٢:</span> القياس؛ لأن سريان النجاسة في جميع الماء تكون بسريان الحركة.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="w-full lg:w-[40%] order-1 lg:order-2 sticky top-10 masalah-image opacity-0 scale-95">
+                    <div class="bg-white p-3 rounded-[2.5rem] shadow-2xl rotate-1 hover:rotate-0 transition-transform duration-500">
+                        <div class="relative overflow-hidden rounded-[2rem] aspect-[4/5] group">
+                            <img src="https://images.pexels.com/photos/416528/pexels-photo-416528.jpeg" alt="Water Qullah" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
+                            <div class="absolute inset-0 bg-gradient-to-t from-black/40 to-transparent opacity-60"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SUMMARY 32: WATER QUANTITY -->
+    <section class="min-h-screen flex items-center justify-center bg-gray-100 py-20 section-summary">
+        <div class="container mx-auto px-6">
+            <div class="bg-white rounded-[3rem] shadow-2xl overflow-hidden max-w-7xl mx-auto flex flex-col md:flex-row relative">
+                <div class="w-full md:w-1/2 h-96 md:h-auto relative overflow-hidden summary-img-wrapper">
+                    <img src="https://images.pexels.com/photos/32569838/pexels-photo-32569838.jpeg" alt="Summary 32" class="absolute inset-0 w-full h-full object-cover summary-img">
+                    <div class="absolute inset-0 bg-primary/10 mix-blend-multiply"></div>
+                </div>
+                <div class="w-full md:w-1/2 p-10 md:p-16 flex flex-col justify-center summary-content">
+                    <h2 class="font-kufi font-bold text-5xl md:text-6xl text-primary mb-10 relative inline-block leading-tight">
+                        خلاصة المسألة
+                        <span class="absolute -bottom-4 right-0 w-32 h-2 bg-accent rounded-full"></span>
+                    </h2>
+                    <p class="font-naskh text-3xl md:text-4xl leading-[5rem] text-gray-600 text-right">
+                        سبب الخلاف هو تعارض ظاهر الأثر مع القياس، والراجح هو <span class="font-bold text-gray-900">القول ١</span> أي التحديد بالقلتين لأن الحديث نص في محل الخلاف ولا يمكن ضبط حد الماء القليل بتحريكه فقوة تحريك الماء تختلف من شخص إلى آخر.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- MAS'ALAH 38: NABIDH (DATE WATER) -->
+    <section class="min-h-screen bg-gray-50 py-24 flex items-center section-masalah">
+        <div class="container mx-auto px-6 lg:px-12">
+            <div class="mb-12 border-r-8 border-primary pr-8 masalah-header opacity-0 translate-x-10">
+                <h3 class="font-kufi font-bold text-4xl md:text-6xl text-primary leading-tight">
+                    مسألة (٣٨) حكم الوضوء بنبيذ التمر في السفر
+                </h3>
+            </div>
+            <div class="flex flex-col lg:flex-row gap-8 lg:gap-12 items-start">
+                <div class="w-full lg:w-[60%] space-y-10 order-2 lg:order-1">
+                    <div class="bg-white rounded-3xl p-10 shadow-lg border border-gray-100 masalah-card opacity-0 translate-y-10">
+                        <h4 class="font-kufi font-bold text-3xl md:text-4xl text-primary mb-8 border-b-2 pb-3 inline-block">الأقوال ونسبتها:</h4>
+                        <div class="font-naskh text-2xl md:text-3xl text-gray-700 leading-[4.5rem] space-y-8">
+                            <p><span class="font-bold text-gray-900">القول ١:</span> يجوز الوضوء بنبيذ التمر في السفر وهو قول أبو حنيفة.</p>
+                            <p><span class="font-bold text-gray-900">القول ٢:</span> لا يجوز الوضوء بنبيذ التمر في السفر وهو قول الجمهور.</p>
+                        </div>
+                    </div>
+                    <div class="bg-white rounded-3xl p-10 shadow-lg border border-gray-100 masalah-card opacity-0 translate-y-10">
+                        <h4 class="font-kufi font-bold text-3xl md:text-4xl text-primary mb-8 border-b-2 pb-3 inline-block">الأدلة:</h4>
+                        <div class="font-naskh text-2xl md:text-3xl text-gray-700 leading-[4.5rem] space-y-8">
+                            <div class="flex items-start gap-4">
+                                <span class="text-accent mt-2 text-3xl">✦</span>
+                                <p><span class="font-bold text-gray-900">القول ١:</span> حديث ابن مسعود رضي الله عنه أن رسول الله صلى الله عليه وسلم قال له ليلة الجن: (تمرة طيبة وماء طهور).</p>
+                            </div>
+                            <div class="flex items-start gap-4">
+                                <span class="text-accent mt-2 text-3xl">✦</span>
+                                <p><span class="font-bold text-gray-900">القول ٢:</span> قوله تعالى: ﴿فَلَمْ تَجِدُوا مَاءً فَتَيَمَّمُوا صَعِيدًا طَيِّبًا﴾.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="w-full lg:w-[40%] order-1 lg:order-2 sticky top-10 masalah-image opacity-0 scale-95">
+                    <div class="bg-white p-3 rounded-[2.5rem] shadow-2xl rotate-1 hover:rotate-0 transition-transform duration-500">
+                        <div class="relative overflow-hidden rounded-[2rem] aspect-[4/5] group">
+                            <img src="https://i.ibb.co.com/cS2q88DH/nabeez-water-dates-fruit-kurma-infused-water-nabeez-water-dates-fruit-kurma-infused-water-nabeez-wat.jpg" alt="Nabidh Dates" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
+                            <div class="absolute inset-0 bg-gradient-to-t from-black/40 to-transparent opacity-60"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SUMMARY 38: NABIDH -->
+    <section class="min-h-screen flex items-center justify-center bg-gray-100 py-20 section-summary">
+        <div class="container mx-auto px-6">
+            <div class="bg-white rounded-[3rem] shadow-2xl overflow-hidden max-w-7xl mx-auto flex flex-col md:flex-row relative">
+                <div class="w-full md:w-1/2 h-96 md:h-auto relative overflow-hidden summary-img-wrapper">
+                    <img src="https://i.ibb.co.com/XrJGtmDp/nabeez-water-dates-fruit-kurma-infused-ramadan-suhor-ai-generative-304017039.jpg" alt="Summary 38" class="absolute inset-0 w-full h-full object-cover summary-img">
+                    <div class="absolute inset-0 bg-primary/10 mix-blend-multiply"></div>
+                </div>
+                <div class="w-full md:w-1/2 p-10 md:p-16 flex flex-col justify-center summary-content">
+                    <h2 class="font-kufi font-bold text-5xl md:text-6xl text-primary mb-10 relative inline-block leading-tight">
+                        خلاصة المسألة
+                        <span class="absolute -bottom-4 right-0 w-32 h-2 bg-accent rounded-full"></span>
+                    </h2>
+                    <p class="font-naskh text-3xl md:text-4xl leading-[5rem] text-gray-600 text-right">
+                        سبب الخلاف هو تعارض ظاهر الآثار التي تدل على جواز الوضوء بالنبيذ مع عموم الآية، والراجح هو <span class="font-bold text-gray-900">القول ٢</span> بأنه لا يصح الوضوء بنبيذ التمر لضعف أدلة القائلين به، وثبت عند مسلم أن ابن مسعود لم يشهد ليلة الجن، وعلى فرض صحتها فهي منسوخة بالآية المدنية.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ######################################################## -->
+    <!-- CHAPTER 3: NAWAQID AL-WUDHU (NULLIFIERS) -->
+    <!-- ######################################################## -->
+
+    <!-- CHAPTER 3 OPENING -->
+    <section class="relative h-screen w-full flex items-center justify-center overflow-hidden section-chapter">
+        <div class="absolute inset-0 z-0">
+            <img src="https://images.pexels.com/photos/9062351/pexels-photo-9062351.jpeg" 
+                 alt="Chapter 3 Cover" 
+                 class="w-full h-full object-cover filter sepia-[0.3] brightness-75 chapter-bg">
+            <div class="absolute inset-0 bg-amber-900/40 mix-blend-multiply"></div>
+        </div>
+        <div class="relative z-10 text-center px-4">
+            <h2 class="font-kufi font-bold text-5xl md:text-7xl lg:text-8xl text-white drop-shadow-lg chapter-title opacity-0 scale-90">
+                نواقض الوضوء
+            </h2>
+            <div class="mt-6 w-1/3 mx-auto border-b border-white/50 chapter-line w-0"></div>
+        </div>
+    </section>
+
+    <!-- MAS'ALAH 44: CAMEL MEAT -->
+    <section class="min-h-screen bg-gray-50 py-24 flex items-center section-masalah">
+        <div class="container mx-auto px-6 lg:px-12">
+            <div class="mb-12 border-r-8 border-primary pr-8 masalah-header opacity-0 translate-x-10">
+                <h3 class="font-kufi font-bold text-4xl md:text-6xl text-primary leading-tight">
+                    مسألة (٤٤) انتقاض الوضوء من أكل لحم الجزور
+                </h3>
+            </div>
+            <div class="flex flex-col lg:flex-row gap-8 lg:gap-12 items-start">
+                <div class="w-full lg:w-[60%] space-y-10 order-2 lg:order-1">
+                    <div class="bg-white rounded-3xl p-10 shadow-lg border border-gray-100 masalah-card opacity-0 translate-y-10">
+                        <h4 class="font-kufi font-bold text-3xl md:text-4xl text-primary mb-8 border-b-2 pb-3 inline-block">الأقوال ونسبتها:</h4>
+                        <div class="font-naskh text-2xl md:text-3xl text-gray-700 leading-[4.5rem] space-y-8">
+                            <p><span class="font-bold text-gray-900">القول ١:</span> لا يجب الوضوء من أكل لحم الجزور وهو قول جمهور الفقهاء.</p>
+                            <p><span class="font-bold text-gray-900">القول ٢:</span> يجب الوضوء من أكل لحم الجزور وهو قول أحمد وإسحاق.</p>
+                        </div>
+                    </div>
+                    <div class="bg-white rounded-3xl p-10 shadow-lg border border-gray-100 masalah-card opacity-0 translate-y-10">
+                        <h4 class="font-kufi font-bold text-3xl md:text-4xl text-primary mb-8 border-b-2 pb-3 inline-block">الأدلة:</h4>
+                        <div class="font-naskh text-2xl md:text-3xl text-gray-700 leading-[4.5rem] space-y-8">
+                            <div class="flex items-start gap-4">
+                                <span class="text-accent mt-2 text-3xl">✦</span>
+                                <p><span class="font-bold text-gray-900">القول ١:</span> حديث جابر بن عبد الله قال: (كان آخر الأمرين من رسول الله صلى الله عليه وسلم ترك الوضوء مما مسته النار).</p>
+                            </div>
+                            <div class="flex items-start gap-4">
+                                <span class="text-accent mt-2 text-3xl">✦</span>
+                                <p><span class="font-bold text-gray-900">القول ٢:</span> حديث جابر بن سمرة أن رجلا سأل رسول الله صلى الله عليه وسلم: (أنتوضأ من لحوم الغنم؟ قال: إن شئت فتوضأ وإن شئت فلا تتوضأ، قال: أنتوضأ من لحوم الإبل؟ قال: نعم).</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="w-full lg:w-[40%] order-1 lg:order-2 sticky top-10 masalah-image opacity-0 scale-95">
+                    <div class="bg-white p-3 rounded-[2.5rem] shadow-2xl rotate-1 hover:rotate-0 transition-transform duration-500">
+                        <div class="relative overflow-hidden rounded-[2rem] aspect-[4/5] group">
+                            <img src="https://images.pexels.com/photos/533990/pexels-photo-533990.jpeg" alt="Camel Meat" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
+                            <div class="absolute inset-0 bg-gradient-to-t from-black/40 to-transparent opacity-60"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SUMMARY 44: CAMEL MEAT -->
+    <section class="min-h-screen flex items-center justify-center bg-gray-100 py-20 section-summary">
+        <div class="container mx-auto px-6">
+            <div class="bg-white rounded-[3rem] shadow-2xl overflow-hidden max-w-7xl mx-auto flex flex-col md:flex-row relative">
+                <div class="w-full md:w-1/2 h-96 md:h-auto relative overflow-hidden summary-img-wrapper">
+                    <img src="https://images.pexels.com/photos/2491829/pexels-photo-2491829.jpeg" alt="Summary 44" class="absolute inset-0 w-full h-full object-cover summary-img">
+                    <div class="absolute inset-0 bg-primary/10 mix-blend-multiply"></div>
+                </div>
+                <div class="w-full md:w-1/2 p-10 md:p-16 flex flex-col justify-center summary-content">
+                    <h2 class="font-kufi font-bold text-5xl md:text-6xl text-primary mb-10 relative inline-block leading-tight">
+                        خلاصة المسألة
+                        <span class="absolute -bottom-4 right-0 w-32 h-2 bg-accent rounded-full"></span>
+                    </h2>
+                    <p class="font-naskh text-3xl md:text-4xl leading-[5rem] text-gray-600 text-right">
+                        سبب الخلاف هل أكل لحم الجزور داخل في عموم ترك الوضوء مما مسته نار أم له حكم خاص به، والراجح هو <span class="font-bold text-gray-900">القول ١</span> بأنه لا يجب الوضوء لدخول لحم الجزور تحت حكم النسخ بترك الوضوء مما مسته النار.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- MAS'ALAH 45: LAUGHING IN PRAYER -->
+    <section class="min-h-screen bg-gray-50 py-24 flex items-center section-masalah">
+        <div class="container mx-auto px-6 lg:px-12">
+            <div class="mb-12 border-r-8 border-primary pr-8 masalah-header opacity-0 translate-x-10">
+                <h3 class="font-kufi font-bold text-4xl md:text-6xl text-primary leading-tight">
+                    مسألة (٤٥) انتقاض الوضوء من الضحك في الصلاة
+                </h3>
+            </div>
+            <div class="flex flex-col lg:flex-row gap-8 lg:gap-12 items-start">
+                <div class="w-full lg:w-[60%] space-y-10 order-2 lg:order-1">
+                    <div class="bg-white rounded-3xl p-10 shadow-lg border border-gray-100 masalah-card opacity-0 translate-y-10">
+                        <h4 class="font-kufi font-bold text-3xl md:text-4xl text-primary mb-8 border-b-2 pb-3 inline-block">الأقوال ونسبتها:</h4>
+                        <div class="font-naskh text-2xl md:text-3xl text-gray-700 leading-[4.5rem] space-y-8">
+                            <p><span class="font-bold text-gray-900">القول ١:</span> يجب الوضوء من الضحك في الصلاة (أبو حنيفة).</p>
+                            <p><span class="font-bold text-gray-900">القول ٢:</span> لا يجب الوضوء من الضحك في الصلاة (الجمهور).</p>
+                        </div>
+                    </div>
+                    <div class="bg-white rounded-3xl p-10 shadow-lg border border-gray-100 masalah-card opacity-0 translate-y-10">
+                        <h4 class="font-kufi font-bold text-3xl md:text-4xl text-primary mb-8 border-b-2 pb-3 inline-block">الأدلة:</h4>
+                        <div class="font-naskh text-2xl md:text-3xl text-gray-700 leading-[4.5rem] space-y-8">
+                            <div class="flex items-start gap-4">
+                                <span class="text-accent mt-2 text-3xl">✦</span>
+                                <p><span class="font-bold text-gray-900">القول ١:</span> مرسل حديث أبي العالية: (أن قومًا ضحكوا في الصلاة، فأمرهم النبي ﷺ بإعادة الوضوء والصلاة).</p>
+                            </div>
+                            <div class="flex items-start gap-4">
+                                <span class="text-accent mt-2 text-3xl">✦</span>
+                                <p><span class="font-bold text-gray-900">القول ٢:</span> الأصل أن الشيء لا ينقض الطهارة في الصلاة وهو نفسه لا ينقضها في غير الصلاة.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="w-full lg:w-[40%] order-1 lg:order-2 sticky top-10 masalah-image opacity-0 scale-95">
+                    <div class="bg-white p-3 rounded-[2.5rem] shadow-2xl rotate-1 hover:rotate-0 transition-transform duration-500">
+                        <div class="relative overflow-hidden rounded-[2rem] aspect-[4/5] group">
+                            <img src="https://images.pexels.com/photos/7313449/pexels-photo-7313449.jpeg" alt="Laughing Prayer" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
+                            <div class="absolute inset-0 bg-gradient-to-t from-black/40 to-transparent opacity-60"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SUMMARY 45: LAUGHING IN PRAYER -->
+    <section class="min-h-screen flex items-center justify-center bg-gray-100 py-20 section-summary">
+        <div class="container mx-auto px-6">
+            <div class="bg-white rounded-[3rem] shadow-2xl overflow-hidden max-w-7xl mx-auto flex flex-col md:flex-row relative">
+                <div class="w-full md:w-1/2 h-96 md:h-auto relative overflow-hidden summary-img-wrapper">
+                    <img src="https://images.pexels.com/photos/6898857/pexels-photo-6898857.jpeg" alt="Summary 45" class="absolute inset-0 w-full h-full object-cover summary-img">
+                    <div class="absolute inset-0 bg-primary/10 mix-blend-multiply"></div>
+                </div>
+                <div class="w-full md:w-1/2 p-10 md:p-16 flex flex-col justify-center summary-content">
+                    <h2 class="font-kufi font-bold text-5xl md:text-6xl text-primary mb-10 relative inline-block leading-tight">
+                        خلاصة المسألة
+                        <span class="absolute -bottom-4 right-0 w-32 h-2 bg-accent rounded-full"></span>
+                    </h2>
+                    <p class="font-naskh text-3xl md:text-4xl leading-[5rem] text-gray-600 text-right">
+                        يرجع سبب الخلاف إلى اختلافهم في تصحيح حديث بطلان الوضوء من الضحك ومخالفته للأصول، والراجح هو <span class="font-bold text-gray-900">القول ٢</span> (لا يجب الوضوء)، وقد وصف ابن رشد القول بوجوب الوضوء بأنه شاذ.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- MAS'ALAH 46: CARRYING DEAD -->
+    <section class="min-h-screen bg-gray-50 py-24 flex items-center section-masalah">
+        <div class="container mx-auto px-6 lg:px-12">
+            <div class="mb-12 border-r-8 border-primary pr-8 masalah-header opacity-0 translate-x-10">
+                <h3 class="font-kufi font-bold text-4xl md:text-6xl text-primary leading-tight">
+                    مسألة (٤٦) انتقاض الوضوء من حمل الميت
+                </h3>
+            </div>
+            <div class="flex flex-col lg:flex-row gap-8 lg:gap-12 items-start">
+                <div class="w-full lg:w-[60%] space-y-10 order-2 lg:order-1">
+                    <div class="bg-white rounded-3xl p-10 shadow-lg border border-gray-100 masalah-card opacity-0 translate-y-10">
+                        <h4 class="font-kufi font-bold text-3xl md:text-4xl text-primary mb-8 border-b-2 pb-3 inline-block">الأقوال ونسبتها:</h4>
+                        <div class="font-naskh text-2xl md:text-3xl text-gray-700 leading-[4.5rem] space-y-8">
+                            <p><span class="font-bold text-gray-900">القول ١:</span> لا يجب الوضوء من حمل الميت وهو قول جمهور العلماء.</p>
+                            <p><span class="font-bold text-gray-900">القول ٢:</span> يجب الوضوء من حمل الميت وهو قول ابن حزم.</p>
+                        </div>
+                    </div>
+                    <div class="bg-white rounded-3xl p-10 shadow-lg border border-gray-100 masalah-card opacity-0 translate-y-10">
+                        <h4 class="font-kufi font-bold text-3xl md:text-4xl text-primary mb-8 border-b-2 pb-3 inline-block">الأدلة:</h4>
+                        <div class="font-naskh text-2xl md:text-3xl text-gray-700 leading-[4.5rem] space-y-8">
+                            <div class="flex items-start gap-4">
+                                <span class="text-accent mt-2 text-3xl">✦</span>
+                                <p><span class="font-bold text-gray-900">القول ١:</span> حديث ابن عباس مرفوعا: (ليس عليكم من غسل ميتكم غسل إذا غسلتموه، فإن ميتكم ليس بنجس).</p>
+                            </div>
+                            <div class="flex items-start gap-4">
+                                <span class="text-accent mt-2 text-3xl">✦</span>
+                                <p><span class="font-bold text-gray-900">القول ٢:</span> حديث أبي هريرة قال صلى الله عليه وسلم: (من غسل ميتا فليغتسل، ومن حمله فليتوضأ).</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="w-full lg:w-[40%] order-1 lg:order-2 sticky top-10 masalah-image opacity-0 scale-95">
+                    <div class="bg-white p-3 rounded-[2.5rem] shadow-2xl rotate-1 hover:rotate-0 transition-transform duration-500">
+                        <div class="relative overflow-hidden rounded-[2rem] aspect-[4/5] group">
+                            <img src="https://images.pexels.com/photos/15456252/pexels-photo-15456252.jpeg" alt="Carrying Dead" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
+                            <div class="absolute inset-0 bg-gradient-to-t from-black/40 to-transparent opacity-60"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SUMMARY 46: CARRYING DEAD -->
+    <section class="min-h-screen flex items-center justify-center bg-gray-100 py-20 section-summary">
+        <div class="container mx-auto px-6">
+            <div class="bg-white rounded-[3rem] shadow-2xl overflow-hidden max-w-7xl mx-auto flex flex-col md:flex-row relative">
+                <div class="w-full md:w-1/2 h-96 md:h-auto relative overflow-hidden summary-img-wrapper">
+                    <img src="https://images.pexels.com/photos/34998658/pexels-photo-34998658.jpeg" alt="Summary 46" class="absolute inset-0 w-full h-full object-cover summary-img">
+                    <div class="absolute inset-0 bg-primary/10 mix-blend-multiply"></div>
+                </div>
+                <div class="w-full md:w-1/2 p-10 md:p-16 flex flex-col justify-center summary-content">
+                    <h2 class="font-kufi font-bold text-5xl md:text-6xl text-primary mb-10 relative inline-block leading-tight">
+                        خلاصة المسألة
+                        <span class="absolute -bottom-4 right-0 w-32 h-2 bg-accent rounded-full"></span>
+                    </h2>
+                    <p class="font-naskh text-3xl md:text-4xl leading-[5rem] text-gray-600 text-right">
+                        سبب الخلاف تعارض ظاهر الحديث مع الأصل، والراجح هو <span class="font-bold text-gray-900">القول ١</span> بأنه لا يجب الوضوء لأن حديث أبي هريرة منسوخ أو معناه لغوي، ووصف ابن رشد القول بوجوب الوضوء بأنه شاذ.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ######################################################## -->
+    <!-- CHAPTER 4: ACTIONS REQUIRING WUDHU -->
+    <!-- ######################################################## -->
+
+    <!-- CHAPTER 4 OPENING -->
+    <section class="relative h-screen w-full flex items-center justify-center overflow-hidden section-chapter">
+        <div class="absolute inset-0 z-0">
+            <img src="https://images.pexels.com/photos/33169801/pexels-photo-33169801.jpeg" 
+                 alt="Chapter 4 Cover" 
+                 class="w-full h-full object-cover filter sepia-[0.3] brightness-75 chapter-bg">
+            <div class="absolute inset-0 bg-amber-900/40 mix-blend-multiply"></div>
+        </div>
+        <div class="relative z-10 text-center px-4">
+            <h2 class="font-kufi font-bold text-5xl md:text-7xl lg:text-8xl text-white drop-shadow-lg chapter-title opacity-0 scale-90">
+                الأفعال التي يشترط لها الوضوء في فعلها
+            </h2>
+            <div class="mt-6 w-1/3 mx-auto border-b border-white/50 chapter-line w-0"></div>
+        </div>
+    </section>
+
+    <!-- MAS'ALAH 47: FUNERAL PRAYER & SUJOOD TILAWAH -->
+    <section class="min-h-screen bg-gray-50 py-24 flex items-center section-masalah">
+        <div class="container mx-auto px-6 lg:px-12">
+            <div class="mb-12 border-r-8 border-primary pr-8 masalah-header opacity-0 translate-x-10">
+                <h3 class="font-kufi font-bold text-4xl md:text-6xl text-primary leading-tight">
+                    مسألة (٤٧) هل تشترط الطهارة لصلاة الجنازة وسجود التلاوة
+                </h3>
+            </div>
+            <div class="flex flex-col lg:flex-row gap-8 lg:gap-12 items-start">
+                <div class="w-full lg:w-[60%] space-y-10 order-2 lg:order-1">
+                    <div class="bg-white rounded-3xl p-10 shadow-lg border border-gray-100 masalah-card opacity-0 translate-y-10">
+                        <h4 class="font-kufi font-bold text-3xl md:text-4xl text-primary mb-8 border-b-2 pb-3 inline-block">الأقوال ونسبتها:</h4>
+                        <div class="font-naskh text-2xl md:text-3xl text-gray-700 leading-[4.5rem] space-y-8">
+                            <p><span class="font-bold text-gray-900">القول ١:</span> لا تشترط الطهارة لصلاة الجنازة وسجود التلاوة وهو قول الشعبي وبعض السلف.</p>
+                            <p><span class="font-bold text-gray-900">القول ٢:</span> تشترط الطهارة لصلاة الجنازة وسجود التلاوة وهو قول الجمهور.</p>
+                        </div>
+                    </div>
+                    <div class="bg-white rounded-3xl p-10 shadow-lg border border-gray-100 masalah-card opacity-0 translate-y-10">
+                        <h4 class="font-kufi font-bold text-3xl md:text-4xl text-primary mb-8 border-b-2 pb-3 inline-block">الأدلة:</h4>
+                        <div class="font-naskh text-2xl md:text-3xl text-gray-700 leading-[4.5rem] space-y-8">
+                            <div class="flex items-start gap-4">
+                                <span class="text-accent mt-2 text-3xl">✦</span>
+                                <p><span class="font-bold text-gray-900">القول ١:</span> اسم الصلاة لا ينطلق على صلاة الجنازة ولا على سجود التلاوة فصلاة الجنازة ليس فيها ركوع ولا سجود.</p>
+                            </div>
+                            <div class="flex items-start gap-4">
+                                <span class="text-accent mt-2 text-3xl">✦</span>
+                                <p><span class="font-bold text-gray-900">القول ٢:</span> اسم الصلاة ينطلق على صلاة الجنازة وعلى السجود نفسه لأن فيه تكبيرا وتسليما.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="w-full lg:w-[40%] order-1 lg:order-2 sticky top-10 masalah-image opacity-0 scale-95">
+                    <div class="bg-white p-3 rounded-[2.5rem] shadow-2xl rotate-1 hover:rotate-0 transition-transform duration-500">
+                        <div class="relative overflow-hidden rounded-[2rem] aspect-[4/5] group">
+                            <img src="https://i.ibb.co.com/qM29BD48/IMG-20251208-WA0063.jpg" alt="Funeral Prayer" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
+                            <div class="absolute inset-0 bg-gradient-to-t from-black/40 to-transparent opacity-60"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SUMMARY 47: FUNERAL PRAYER & SUJOOD TILAWAH -->
+    <section class="min-h-screen flex items-center justify-center bg-gray-100 py-20 section-summary">
+        <div class="container mx-auto px-6">
+            <div class="bg-white rounded-[3rem] shadow-2xl overflow-hidden max-w-7xl mx-auto flex flex-col md:flex-row relative">
+                <div class="w-full md:w-1/2 h-96 md:h-auto relative overflow-hidden summary-img-wrapper">
+                    <img src="https://i.ibb.co.com/ksfbYDRk/IMG-20251208-WA0064.jpg" alt="Summary 47" class="absolute inset-0 w-full h-full object-cover summary-img">
+                    <div class="absolute inset-0 bg-primary/10 mix-blend-multiply"></div>
+                </div>
+                <div class="w-full md:w-1/2 p-10 md:p-16 flex flex-col justify-center summary-content">
+                    <h2 class="font-kufi font-bold text-5xl md:text-6xl text-primary mb-10 relative inline-block leading-tight">
+                        خلاصة المسألة
+                        <span class="absolute -bottom-4 right-0 w-32 h-2 bg-accent rounded-full"></span>
+                    </h2>
+                    <p class="font-naskh text-3xl md:text-4xl leading-[5rem] text-gray-600 text-right">
+                        سبب الخلاف هو الاحتمال العارض في انطلاق اسم الصلاة على صلاة الجنازة وعلى سجود التلاوة، والراجح هو <span class="font-bold text-gray-900">القول ٢</span> باشتراط الطهارة لصلاة الجنازة وسجود التلاوة لأن دليلهم أقوى فإلحاق صلاة الجنازة وسجود التلاوة بالصلاة أولى.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- MAS'ALAH 48: TOUCHING MUSHAF -->
+    <section class="min-h-screen bg-gray-50 py-24 flex items-center section-masalah">
+        <div class="container mx-auto px-6 lg:px-12">
+            <div class="mb-12 border-r-8 border-primary pr-8 masalah-header opacity-0 translate-x-10">
+                <h3 class="font-kufi font-bold text-4xl md:text-6xl text-primary leading-tight">
+                    مسألة (٤٨) هل الوضوء شرط في مس المصحف
+                </h3>
+            </div>
+            <div class="flex flex-col lg:flex-row gap-8 lg:gap-12 items-start">
+                <div class="w-full lg:w-[60%] space-y-10 order-2 lg:order-1">
+                    <div class="bg-white rounded-3xl p-10 shadow-lg border border-gray-100 masalah-card opacity-0 translate-y-10">
+                        <h4 class="font-kufi font-bold text-3xl md:text-4xl text-primary mb-8 border-b-2 pb-3 inline-block">الأقوال ونسبتها:</h4>
+                        <div class="font-naskh text-2xl md:text-3xl text-gray-700 leading-[4.5rem] space-y-8">
+                            <p><span class="font-bold text-gray-900">القول ١:</span> الوضوء شرط لمس المصحف وهو قول الأئمة الأربعة.</p>
+                            <p><span class="font-bold text-gray-900">القول ٢:</span> الوضوء ليس بشرط لمس المصحف وهو قول أهل الظاهر.</p>
+                        </div>
+                    </div>
+                    <div class="bg-white rounded-3xl p-10 shadow-lg border border-gray-100 masalah-card opacity-0 translate-y-10">
+                        <h4 class="font-kufi font-bold text-3xl md:text-4xl text-primary mb-8 border-b-2 pb-3 inline-block">الأدلة:</h4>
+                        <div class="font-naskh text-2xl md:text-3xl text-gray-700 leading-[4.5rem] space-y-8">
+                            <div class="flex items-start gap-4">
+                                <span class="text-accent mt-2 text-3xl">✦</span>
+                                <p><span class="font-bold text-gray-900">القول ١:</span> قوله تعالى: ﴿لَّا يَمَسُّهُۥٓ إِلَّا ٱلۡمُطَهَّرُونَ﴾ المطهرون هم بنو آدم.</p>
+                            </div>
+                            <div class="flex items-start gap-4">
+                                <span class="text-accent mt-2 text-3xl">✦</span>
+                                <p><span class="font-bold text-gray-900">القول ٢:</span> قوله تعالى: ﴿لَّا يَمَسُّهُۥٓ إِلَّا ٱلۡمُطَهَّرُونَ﴾ المطهرون الملائكة والآية للخبر فقط.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="w-full lg:w-[40%] order-1 lg:order-2 sticky top-10 masalah-image opacity-0 scale-95">
+                    <div class="bg-white p-3 rounded-[2.5rem] shadow-2xl rotate-1 hover:rotate-0 transition-transform duration-500">
+                        <div class="relative overflow-hidden rounded-[2rem] aspect-[4/5] group">
+                            <img src="https://i.ibb.co.com/tTf3z28Q/IMG-20251208-WA0079.jpg" alt="Touching Mushaf" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
+                            <div class="absolute inset-0 bg-gradient-to-t from-black/40 to-transparent opacity-60"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SUMMARY 48: TOUCHING MUSHAF -->
+    <section class="min-h-screen flex items-center justify-center bg-gray-100 py-20 section-summary">
+        <div class="container mx-auto px-6">
+            <div class="bg-white rounded-[3rem] shadow-2xl overflow-hidden max-w-7xl mx-auto flex flex-col md:flex-row relative">
+                <div class="w-full md:w-1/2 h-96 md:h-auto relative overflow-hidden summary-img-wrapper">
+                    <img src="https://i.ibb.co.com/LhChPHMG/IMG-20251208-WA0081.jpg" alt="Summary 48" class="absolute inset-0 w-full h-full object-cover summary-img">
+                    <div class="absolute inset-0 bg-primary/10 mix-blend-multiply"></div>
+                </div>
+                <div class="w-full md:w-1/2 p-10 md:p-16 flex flex-col justify-center summary-content">
+                    <h2 class="font-kufi font-bold text-5xl md:text-6xl text-primary mb-10 relative inline-block leading-tight">
+                        خلاصة المسألة
+                        <span class="absolute -bottom-4 right-0 w-32 h-2 bg-accent rounded-full"></span>
+                    </h2>
+                    <p class="font-naskh text-3xl md:text-4xl leading-[5rem] text-gray-600 text-right">
+                        سبب الخلاف تردد قوله تعالى ﴿لَّا يَمَسُّهُۥٓ إِلَّا ٱلۡمُطَهَّرُونَ﴾ بين الخبر والنهي وهل المطهرون هم بنو آدم أم الملائكة، والراجح هو <span class="font-bold text-gray-900">القول ١</span> باشتراط الطهارة لمس المصحف والآية نص في محل الخلاف.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- MAS'ALAH 51: TAWAF -->
+    <section class="min-h-screen bg-gray-50 py-24 flex items-center section-masalah">
+        <div class="container mx-auto px-6 lg:px-12">
+            <div class="mb-12 border-r-8 border-primary pr-8 masalah-header opacity-0 translate-x-10">
+                <h3 class="font-kufi font-bold text-4xl md:text-6xl text-primary leading-tight">
+                    مسألة (٥١) هل يشترط الوضوء لصحة الطواف بالبيت
+                </h3>
+            </div>
+            <div class="flex flex-col lg:flex-row gap-8 lg:gap-12 items-start">
+                <div class="w-full lg:w-[60%] space-y-10 order-2 lg:order-1">
+                    <div class="bg-white rounded-3xl p-10 shadow-lg border border-gray-100 masalah-card opacity-0 translate-y-10">
+                        <h4 class="font-kufi font-bold text-3xl md:text-4xl text-primary mb-8 border-b-2 pb-3 inline-block">الأقوال ونسبتها:</h4>
+                        <div class="font-naskh text-2xl md:text-3xl text-gray-700 leading-[4.5rem] space-y-8">
+                            <p><span class="font-bold text-gray-900">القول ١:</span> يشترط الوضوء لصحة الطواف وهو قول مالك والشافعي وأحمد.</p>
+                            <p><span class="font-bold text-gray-900">القول ٢:</span> لا يشترط الوضوء لصحة الطواف لكن يجب وهو قول أبو حنيفة.</p>
+                        </div>
+                    </div>
+                    <div class="bg-white rounded-3xl p-10 shadow-lg border border-gray-100 masalah-card opacity-0 translate-y-10">
+                        <h4 class="font-kufi font-bold text-3xl md:text-4xl text-primary mb-8 border-b-2 pb-3 inline-block">الأدلة:</h4>
+                        <div class="font-naskh text-2xl md:text-3xl text-gray-700 leading-[4.5rem] space-y-8">
+                            <div class="flex items-start gap-4">
+                                <span class="text-accent mt-2 text-3xl">✦</span>
+                                <p><span class="font-bold text-gray-900">القول ١:</span> منع النبي صلى الله عليه وسلم الحائظ من الطواف كما منعها من الصلاة.</p>
+                            </div>
+                            <div class="flex items-start gap-4">
+                                <span class="text-accent mt-2 text-3xl">✦</span>
+                                <p><span class="font-bold text-gray-900">القول ٢:</span> ليس كل شيء منعه الحيض فالطهارة شرط في فعله إذا ارتفع الحيض فالصيام لا يصح مع الحيض وإذا ارتفع الحيض وجب القضاء.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="w-full lg:w-[40%] order-1 lg:order-2 sticky top-10 masalah-image opacity-0 scale-95">
+                    <div class="bg-white p-3 rounded-[2.5rem] shadow-2xl rotate-1 hover:rotate-0 transition-transform duration-500">
+                        <div class="relative overflow-hidden rounded-[2rem] aspect-[4/5] group">
+                            <img src="https://images.pexels.com/photos/18274181/pexels-photo-18274181.jpeg" alt="Tawaf" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
+                            <div class="absolute inset-0 bg-gradient-to-t from-black/40 to-transparent opacity-60"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SUMMARY 51: TAWAF -->
+    <section class="min-h-screen flex items-center justify-center bg-gray-100 py-20 section-summary">
+        <div class="container mx-auto px-6">
+            <div class="bg-white rounded-[3rem] shadow-2xl overflow-hidden max-w-7xl mx-auto flex flex-col md:flex-row relative">
+                <div class="w-full md:w-1/2 h-96 md:h-auto relative overflow-hidden summary-img-wrapper">
+                    <img src="https://images.pexels.com/photos/34981839/pexels-photo-34981839.jpeg" alt="Summary 51" class="absolute inset-0 w-full h-full object-cover summary-img">
+                    <div class="absolute inset-0 bg-primary/10 mix-blend-multiply"></div>
+                </div>
+                <div class="w-full md:w-1/2 p-10 md:p-16 flex flex-col justify-center summary-content">
+                    <h2 class="font-kufi font-bold text-5xl md:text-6xl text-primary mb-10 relative inline-block leading-tight">
+                        خلاصة المسألة
+                        <span class="absolute -bottom-4 right-0 w-32 h-2 bg-accent rounded-full"></span>
+                    </h2>
+                    <p class="font-naskh text-3xl md:text-4xl leading-[5rem] text-gray-600 text-right">
+                        سبب الخلاف تردد الطواف بين أن يلحق حكمه بحكم الصلاة أو لا يلحق، والراجح هو <span class="font-bold text-gray-900">القول ١</span> باشتراط الوضوء للطواف وأدلة هذا القول نص في محل الخلاف.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ######################################################## -->
+    <!-- CHAPTER 5: GHUSL -->
+    <!-- ######################################################## -->
+
+    <!-- CHAPTER 5 OPENING -->
+    <section class="relative h-screen w-full flex items-center justify-center overflow-hidden section-chapter">
+        <div class="absolute inset-0 z-0">
+            <img src="https://images.pexels.com/photos/33181344/pexels-photo-33181344.jpeg" 
+                 alt="Chapter 5 Cover" 
+                 class="w-full h-full object-cover filter sepia-[0.3] brightness-75 chapter-bg">
+            <div class="absolute inset-0 bg-amber-900/40 mix-blend-multiply"></div>
+        </div>
+        <div class="relative z-10 text-center px-4">
+            <h2 class="font-kufi font-bold text-5xl md:text-7xl lg:text-8xl text-white drop-shadow-lg chapter-title opacity-0 scale-90">
+                معرفة طهارة الغسل
+            </h2>
+            <div class="mt-6 w-1/3 mx-auto border-b border-white/50 chapter-line w-0"></div>
+        </div>
+    </section>
+
+    <!-- MAS'ALAH 54: WUDHU AT START OF GHUSL -->
+    <section class="min-h-screen bg-gray-50 py-24 flex items-center section-masalah">
+        <div class="container mx-auto px-6 lg:px-12">
+            <div class="mb-12 border-r-8 border-primary pr-8 masalah-header opacity-0 translate-x-10">
+                <h3 class="font-kufi font-bold text-4xl md:text-6xl text-primary leading-tight">
+                    مسألة (٥٤) هل يشترط الوضوء أول غسل الجنابة
+                </h3>
+            </div>
+            <div class="flex flex-col lg:flex-row gap-8 lg:gap-12 items-start">
+                <div class="w-full lg:w-[60%] space-y-10 order-2 lg:order-1">
+                    <div class="bg-white rounded-3xl p-10 shadow-lg border border-gray-100 masalah-card opacity-0 translate-y-10">
+                        <h4 class="font-kufi font-bold text-3xl md:text-4xl text-primary mb-8 border-b-2 pb-3 inline-block">الأقوال ونسبتها:</h4>
+                        <div class="font-naskh text-2xl md:text-3xl text-gray-700 leading-[4.5rem] space-y-8">
+                            <p><span class="font-bold text-gray-900">القول ١:</span> الوضوء أول الغسل ليس من شرط التطهر للحدثين وهو قول جمهور العلماء.</p>
+                            <p><span class="font-bold text-gray-900">القول ٢:</span> الوضوء أول الغسل شرط في التطهر من الحدث الأصغر وهو قول الشافعي.</p>
+                        </div>
+                    </div>
+                    <div class="bg-white rounded-3xl p-10 shadow-lg border border-gray-100 masalah-card opacity-0 translate-y-10">
+                        <h4 class="font-kufi font-bold text-3xl md:text-4xl text-primary mb-8 border-b-2 pb-3 inline-block">الأدلة:</h4>
+                        <div class="font-naskh text-2xl md:text-3xl text-gray-700 leading-[4.5rem] space-y-8">
+                            <div class="flex items-start gap-4">
+                                <span class="text-accent mt-2 text-3xl">✦</span>
+                                <p><span class="font-bold text-gray-900">القول ١:</span> حديث أم سلمة لما سألت هل تنقض ضفر رأسها لغسل الجنابة فقال صلى الله عليه وسلم إنما يكفيك أن تحثي على رأسك ثلاث حثيات.</p>
+                            </div>
+                            <div class="flex items-start gap-4">
+                                <span class="text-accent mt-2 text-3xl">✦</span>
+                                <p><span class="font-bold text-gray-900">القول ٢:</span> النظر يقتضي أن يكون الغسل شرطا لصحة الوضوء لأن الوضوء قبل الغسل لا يرفع الحدث ولا يكسب طهارة.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="w-full lg:w-[40%] order-1 lg:order-2 sticky top-10 masalah-image opacity-0 scale-95">
+                    <div class="bg-white p-3 rounded-[2.5rem] shadow-2xl rotate-1 hover:rotate-0 transition-transform duration-500">
+                        <div class="relative overflow-hidden rounded-[2rem] aspect-[4/5] group">
+                            <img src="https://images.pexels.com/photos/6634890/pexels-photo-6634890.jpeg" alt="Ghusl Start" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
+                            <div class="absolute inset-0 bg-gradient-to-t from-black/40 to-transparent opacity-60"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SUMMARY 54: WUDHU AT START OF GHUSL -->
+    <section class="min-h-screen flex items-center justify-center bg-gray-100 py-20 section-summary">
+        <div class="container mx-auto px-6">
+            <div class="bg-white rounded-[3rem] shadow-2xl overflow-hidden max-w-7xl mx-auto flex flex-col md:flex-row relative">
+                <div class="w-full md:w-1/2 h-96 md:h-auto relative overflow-hidden summary-img-wrapper">
+                    <img src="https://images.pexels.com/photos/4154987/pexels-photo-4154987.jpeg" alt="Summary 54" class="absolute inset-0 w-full h-full object-cover summary-img">
+                    <div class="absolute inset-0 bg-primary/10 mix-blend-multiply"></div>
+                </div>
+                <div class="w-full md:w-1/2 p-10 md:p-16 flex flex-col justify-center summary-content">
+                    <h2 class="font-kufi font-bold text-5xl md:text-6xl text-primary mb-10 relative inline-block leading-tight">
+                        خلاصة المسألة
+                        <span class="absolute -bottom-4 right-0 w-32 h-2 bg-accent rounded-full"></span>
+                    </h2>
+                    <p class="font-naskh text-3xl md:text-4xl leading-[5rem] text-gray-600 text-right">
+                        سبب الخلاف معارضة القياس لظاهر الحديث وهل يحمل فعله صلى الله عليه وسلم على الوجوب أم الندب، والراجح هو <span class="font-bold text-gray-900">القول ١</span> بأن الوضوء أول الغسل ليس شرطا حملا لحديث عائشة وأم سلمة على الندب.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- MAS'ALAH 55: NIYYAH IN GHUSL -->
+    <section class="min-h-screen bg-gray-50 py-24 flex items-center section-masalah">
+        <div class="container mx-auto px-6 lg:px-12">
+            <div class="mb-12 border-r-8 border-primary pr-8 masalah-header opacity-0 translate-x-10">
+                <h3 class="font-kufi font-bold text-4xl md:text-6xl text-primary leading-tight">
+                    المسألة (٥٥): هل النية شرط في صحة الغسل؟
+                </h3>
+            </div>
+            <div class="flex flex-col lg:flex-row gap-8 lg:gap-12 items-start">
+                <div class="w-full lg:w-[60%] space-y-10 order-2 lg:order-1">
+                    <div class="bg-white rounded-3xl p-10 shadow-lg border border-gray-100 masalah-card opacity-0 translate-y-10">
+                        <h4 class="font-kufi font-bold text-3xl md:text-4xl text-primary mb-8 border-b-2 pb-3 inline-block">الأقوال ونسبتها:</h4>
+                        <div class="font-naskh text-2xl md:text-3xl text-gray-700 leading-[4.5rem] space-y-8">
+                            <p><span class="font-bold text-gray-900">القول ١:</span> النية شرط في صحة الغسل (مالك، الشافعي، أحمد، داود).</p>
+                            <p><span class="font-bold text-gray-900">القول ٢:</span> النية ليست شرطًا في صحة الغسل (أبو حنيفة، الثوري).</p>
+                        </div>
+                    </div>
+                    <div class="bg-white rounded-3xl p-10 shadow-lg border border-gray-100 masalah-card opacity-0 translate-y-10">
+                        <h4 class="font-kufi font-bold text-3xl md:text-4xl text-primary mb-8 border-b-2 pb-3 inline-block">الأدلة:</h4>
+                        <div class="font-naskh text-2xl md:text-3xl text-gray-700 leading-[4.5rem] space-y-8">
+                            <div class="flex items-start gap-4">
+                                <span class="text-accent mt-2 text-3xl">✦</span>
+                                <p><span class="font-bold text-gray-900">القول ١:</span> قوله ﷺ: (إنما الأعمال بالنيات).</p>
+                            </div>
+                            <div class="flex items-start gap-4">
+                                <span class="text-accent mt-2 text-3xl">✦</span>
+                                <p><span class="font-bold text-gray-900">القول ٢:</span> الغسل عبادة معقولة المعنى كإزالة النجاسة، فلا تفتقر إلى نية.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="w-full lg:w-[40%] order-1 lg:order-2 sticky top-10 masalah-image opacity-0 scale-95">
+                    <div class="bg-white p-3 rounded-[2.5rem] shadow-2xl rotate-1 hover:rotate-0 transition-transform duration-500">
+                        <div class="relative overflow-hidden rounded-[2rem] aspect-[4/5] group">
+                            <img src="https://images.pexels.com/photos/4194865/pexels-photo-4194865.jpeg" alt="Ghusl Niyyah" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
+                            <div class="absolute inset-0 bg-gradient-to-t from-black/40 to-transparent opacity-60"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SUMMARY 55: NIYYAH IN GHUSL -->
+    <section class="min-h-screen flex items-center justify-center bg-gray-100 py-20 section-summary">
+        <div class="container mx-auto px-6">
+            <div class="bg-white rounded-[3rem] shadow-2xl overflow-hidden max-w-7xl mx-auto flex flex-col md:flex-row relative">
+                <div class="w-full md:w-1/2 h-96 md:h-auto relative overflow-hidden summary-img-wrapper">
+                    <img src="https://images.pexels.com/photos/7066143/pexels-photo-7066143.jpeg" alt="Summary 55" class="absolute inset-0 w-full h-full object-cover summary-img">
+                    <div class="absolute inset-0 bg-primary/10 mix-blend-multiply"></div>
+                </div>
+                <div class="w-full md:w-1/2 p-10 md:p-16 flex flex-col justify-center summary-content">
+                    <h2 class="font-kufi font-bold text-5xl md:text-6xl text-primary mb-10 relative inline-block leading-tight">
+                        خلاصة المسألة
+                        <span class="absolute -bottom-4 right-0 w-32 h-2 bg-accent rounded-full"></span>
+                    </h2>
+                    <p class="font-naskh text-3xl md:text-4xl leading-[5rem] text-gray-600 text-right">
+                        يرجع سبب الخلاف إلى تردد الغسل بين أن يكون عبادة محضة (غير معقولة المعنى) وبين أن يكون عبادة معقولة المعنى (للنظافة)، والراجح هو <span class="font-bold text-gray-900">القول ١</span> (اشتراط النية) لأن غسل الجنابة عبادة كالوضوء، والعبادة تفتقر إلى نية.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- MAS'ALAH 57: TAKHLIL HAIR -->
+    <section class="min-h-screen bg-gray-50 py-24 flex items-center section-masalah">
+        <div class="container mx-auto px-6 lg:px-12">
+            <div class="mb-12 border-r-8 border-primary pr-8 masalah-header opacity-0 translate-x-10">
+                <h3 class="font-kufi font-bold text-4xl md:text-6xl text-primary leading-tight">
+                    المسألة (٥٧): حكم تخليل شعر الرأس في الغسل
+                </h3>
+            </div>
+            <div class="flex flex-col lg:flex-row gap-8 lg:gap-12 items-start">
+                <div class="w-full lg:w-[60%] space-y-10 order-2 lg:order-1">
+                    <div class="bg-white rounded-3xl p-10 shadow-lg border border-gray-100 masalah-card opacity-0 translate-y-10">
+                        <h4 class="font-kufi font-bold text-3xl md:text-4xl text-primary mb-8 border-b-2 pb-3 inline-block">الأقوال ونسبتها:</h4>
+                        <div class="font-naskh text-2xl md:text-3xl text-gray-700 leading-[4.5rem] space-y-8">
+                            <p><span class="font-bold text-gray-900">القول ١:</span> يجب تخليل الرأس في الغسل (الجمهور).</p>
+                            <p><span class="font-bold text-gray-900">القول ٢:</span> يستحب تخليل الرأس في الغسل ولا يجب (مالك في رواية).</p>
+                        </div>
+                    </div>
+                    <div class="bg-white rounded-3xl p-10 shadow-lg border border-gray-100 masalah-card opacity-0 translate-y-10">
+                        <h4 class="font-kufi font-bold text-3xl md:text-4xl text-primary mb-8 border-b-2 pb-3 inline-block">الأدلة:</h4>
+                        <div class="font-naskh text-2xl md:text-3xl text-gray-700 leading-[4.5rem] space-y-8">
+                            <div class="flex items-start gap-4">
+                                <span class="text-accent mt-2 text-3xl">✦</span>
+                                <p><span class="font-bold text-gray-900">القول ١:</span> حديث أبي هريرة قال النبي ﷺ: (تحت كل شعرة جنابة، فأنقوا البشرة وبلوا الشعر).</p>
+                            </div>
+                            <div class="flex items-start gap-4">
+                                <span class="text-accent mt-2 text-3xl">✦</span>
+                                <p><span class="font-bold text-gray-900">القول ٢:</span> حديث أم سلمة للنبي ﷺ: (إنما يكفيك أن تحثي على رأسك ثلاث حثيات).</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="w-full lg:w-[40%] order-1 lg:order-2 sticky top-10 masalah-image opacity-0 scale-95">
+                    <div class="bg-white p-3 rounded-[2.5rem] shadow-2xl rotate-1 hover:rotate-0 transition-transform duration-500">
+                        <div class="relative overflow-hidden rounded-[2rem] aspect-[4/5] group">
+                            <img src="https://images.pexels.com/photos/4194864/pexels-photo-4194864.jpeg" alt="Takhlil Hair" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
+                            <div class="absolute inset-0 bg-gradient-to-t from-black/40 to-transparent opacity-60"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SUMMARY 57: TAKHLIL HAIR -->
+    <section class="min-h-screen flex items-center justify-center bg-gray-100 py-20 section-summary">
+        <div class="container mx-auto px-6">
+            <div class="bg-white rounded-[3rem] shadow-2xl overflow-hidden max-w-7xl mx-auto flex flex-col md:flex-row relative">
+                <div class="w-full md:w-1/2 h-96 md:h-auto relative overflow-hidden summary-img-wrapper">
+                    <img src="https://images.pexels.com/photos/3758493/pexels-photo-3758493.jpeg" alt="Summary 57" class="absolute inset-0 w-full h-full object-cover summary-img">
+                    <div class="absolute inset-0 bg-primary/10 mix-blend-multiply"></div>
+                </div>
+                <div class="w-full md:w-1/2 p-10 md:p-16 flex flex-col justify-center summary-content">
+                    <h2 class="font-kufi font-bold text-5xl md:text-6xl text-primary mb-10 relative inline-block leading-tight">
+                        خلاصة المسألة
+                        <span class="absolute -bottom-4 right-0 w-32 h-2 bg-accent rounded-full"></span>
+                    </h2>
+                    <p class="font-naskh text-3xl md:text-4xl leading-[5rem] text-gray-600 text-right">
+                        يرجع سبب الخلاف إلى معارضة ظاهر حديث أم سلمة لحديث عائشة وأبي هريرة، والراجح هو <span class="font-bold text-gray-900">القول ١</span> (يجب التخليل) لأن أدلتهم أقوى، ولا يمكن ضمان وصول الماء إلى بشرة الرأس إلا مع التخليل، خصوصًا عند كثافة الشعر.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ######################################################## -->
+    <!-- CHAPTER 6: NAWAQID AL-GHUSL (NULLIFIERS) -->
+    <!-- ######################################################## -->
+
+    <!-- CHAPTER 6 OPENING -->
+    <section class="relative h-screen w-full flex items-center justify-center overflow-hidden section-chapter">
+        <div class="absolute inset-0 z-0">
+            <img src="https://images.pexels.com/photos/7664073/pexels-photo-7664073.jpeg" 
+                 alt="Chapter 6 Cover" 
+                 class="w-full h-full object-cover filter sepia-[0.3] brightness-75 chapter-bg">
+            <div class="absolute inset-0 bg-amber-900/40 mix-blend-multiply"></div>
+        </div>
+        <div class="relative z-10 text-center px-4">
+            <h2 class="font-kufi font-bold text-5xl md:text-7xl lg:text-8xl text-white drop-shadow-lg chapter-title opacity-0 scale-90">
+                نواقض الغسل
+            </h2>
+            <div class="mt-6 w-1/3 mx-auto border-b border-white/50 chapter-line w-0"></div>
+        </div>
+    </section>
+
+    <!-- MAS'ALAH 59: INTERCOURSE GHUSL -->
+    <section class="min-h-screen bg-gray-50 py-24 flex items-center section-masalah">
+        <div class="container mx-auto px-6 lg:px-12">
+            <div class="mb-12 border-r-8 border-primary pr-8 masalah-header opacity-0 translate-x-10">
+                <h3 class="font-kufi font-bold text-4xl md:text-6xl text-primary leading-tight">
+                    مسألة (٥٩) الوطء الموجب للغسل
+                </h3>
+            </div>
+            <div class="flex flex-col lg:flex-row gap-8 lg:gap-12 items-start">
+                <div class="w-full lg:w-[60%] space-y-10 order-2 lg:order-1">
+                    <div class="bg-white rounded-3xl p-10 shadow-lg border border-gray-100 masalah-card opacity-0 translate-y-10">
+                        <h4 class="font-kufi font-bold text-3xl md:text-4xl text-primary mb-8 border-b-2 pb-3 inline-block">الأقوال ونسبتها:</h4>
+                        <div class="font-naskh text-2xl md:text-3xl text-gray-700 leading-[4.5rem] space-y-8">
+                            <p><span class="font-bold text-gray-900">القول ١:</span> يجب الغسل في التقاء الختانين ولو لم ينزل وهو قول أكثر الفقهاء.</p>
+                            <p><span class="font-bold text-gray-900">القول ٢:</span> يجب الغسل في التقاء الختانين إذا أنزل فقط وهو قول قوم من أهل الظاهر.</p>
+                        </div>
+                    </div>
+                    <div class="bg-white rounded-3xl p-10 shadow-lg border border-gray-100 masalah-card opacity-0 translate-y-10">
+                        <h4 class="font-kufi font-bold text-3xl md:text-4xl text-primary mb-8 border-b-2 pb-3 inline-block">الأدلة:</h4>
+                        <div class="font-naskh text-2xl md:text-3xl text-gray-700 leading-[4.5rem] space-y-8">
+                            <div class="flex items-start gap-4">
+                                <span class="text-accent mt-2 text-3xl">✦</span>
+                                <p><span class="font-bold text-gray-900">القول ١:</span> حديث أبي هريرة قال صلى الله عليه وسلم: (إذا قعد بين شعبها الأربع وألزق الختان بالختان فقد وجب الغسل).</p>
+                            </div>
+                            <div class="flex items-start gap-4">
+                                <span class="text-accent mt-2 text-3xl">✦</span>
+                                <p><span class="font-bold text-gray-900">القول ٢:</span> حديث عثمان رضي الله عنه أنه سئل فقيل له: (أرأيت الرجل إذا جامع أهله ولم يمن، فقال: يتوضأ كما يتوضأ للصلاة، سمعته من رسول الله صلى الله عليه وسلم).</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="w-full lg:w-[40%] order-1 lg:order-2 sticky top-10 masalah-image opacity-0 scale-95">
+                    <div class="bg-white p-3 rounded-[2.5rem] shadow-2xl rotate-1 hover:rotate-0 transition-transform duration-500">
+                        <div class="relative overflow-hidden rounded-[2rem] aspect-[4/5] group">
+                            <img src="https://images.pexels.com/photos/4045539/pexels-photo-4045539.jpeg" alt="Intercourse Ghusl" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
+                            <div class="absolute inset-0 bg-gradient-to-t from-black/40 to-transparent opacity-60"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SUMMARY 59: INTERCOURSE GHUSL -->
+    <section class="min-h-screen flex items-center justify-center bg-gray-100 py-20 section-summary">
+        <div class="container mx-auto px-6">
+            <div class="bg-white rounded-[3rem] shadow-2xl overflow-hidden max-w-7xl mx-auto flex flex-col md:flex-row relative">
+                <div class="w-full md:w-1/2 h-96 md:h-auto relative overflow-hidden summary-img-wrapper">
+                    <img src="https://images.pexels.com/photos/3231743/pexels-photo-3231743.jpeg" alt="Summary 59" class="absolute inset-0 w-full h-full object-cover summary-img">
+                    <div class="absolute inset-0 bg-primary/10 mix-blend-multiply"></div>
+                </div>
+                <div class="w-full md:w-1/2 p-10 md:p-16 flex flex-col justify-center summary-content">
+                    <h2 class="font-kufi font-bold text-5xl md:text-6xl text-primary mb-10 relative inline-block leading-tight">
+                        خلاصة المسألة
+                        <span class="absolute -bottom-4 right-0 w-32 h-2 bg-accent rounded-full"></span>
+                    </h2>
+                    <p class="font-naskh text-3xl md:text-4xl leading-[5rem] text-gray-600 text-right">
+                        سبب الخلاف تعارض ظاهر الأحاديث في ذلك، والراجح هو <span class="font-bold text-gray-900">القول ١</span> بوجوب الغسل في التقاء الختانين ولو من غير إنزال لأن حديث أبي هريرة وعائشة ناسخ لحديث عثمان.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- MAS'ALAH 60: SPERM EMISSION -->
+    <section class="min-h-screen bg-gray-50 py-24 flex items-center section-masalah">
+        <div class="container mx-auto px-6 lg:px-12">
+            <div class="mb-12 border-r-8 border-primary pr-8 masalah-header opacity-0 translate-x-10">
+                <h3 class="font-kufi font-bold text-4xl md:text-6xl text-primary leading-tight">
+                    مسألة (٦٠) صفة خروج المني الموجب للغسل
+                </h3>
+            </div>
+            <div class="flex flex-col lg:flex-row gap-8 lg:gap-12 items-start">
+                <div class="w-full lg:w-[60%] space-y-10 order-2 lg:order-1">
+                    <div class="bg-white rounded-3xl p-10 shadow-lg border border-gray-100 masalah-card opacity-0 translate-y-10">
+                        <h4 class="font-kufi font-bold text-3xl md:text-4xl text-primary mb-8 border-b-2 pb-3 inline-block">الأقوال ونسبتها:</h4>
+                        <div class="font-naskh text-2xl md:text-3xl text-gray-700 leading-[4.5rem] space-y-8">
+                            <p><span class="font-bold text-gray-900">القول ١:</span> خروج المني الموجب للغسل أن يكون بلذة ولا يجب الغسل لو خرج بدون لذة وهو قول أبو حنيفة ومالك وأحمد.</p>
+                            <p><span class="font-bold text-gray-900">القول ٢:</span> خروج المني مطلقا موجب للغسل بلذة وبدون لذة وهو قول الشافعي.</p>
+                        </div>
+                    </div>
+                    <div class="bg-white rounded-3xl p-10 shadow-lg border border-gray-100 masalah-card opacity-0 translate-y-10">
+                        <h4 class="font-kufi font-bold text-3xl md:text-4xl text-primary mb-8 border-b-2 pb-3 inline-block">الأدلة:</h4>
+                        <div class="font-naskh text-2xl md:text-3xl text-gray-700 leading-[4.5rem] space-y-8">
+                            <div class="flex items-start gap-4">
+                                <span class="text-accent mt-2 text-3xl">✦</span>
+                                <p><span class="font-bold text-gray-900">القول ١:</span> قوله صلى الله عليه وسلم لعلي: (إذا فضخت الماء فاغتسل).</p>
+                            </div>
+                            <div class="flex items-start gap-4">
+                                <span class="text-accent mt-2 text-3xl">✦</span>
+                                <p><span class="font-bold text-gray-900">القول ٢:</span> قوله صلى الله عليه وسلم: (إنما الماء من الماء)، دل على موجب الغسل خروج المني ولو بدون لذة.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="w-full lg:w-[40%] order-1 lg:order-2 sticky top-10 masalah-image opacity-0 scale-95">
+                    <div class="bg-white p-3 rounded-[2.5rem] shadow-2xl rotate-1 hover:rotate-0 transition-transform duration-500">
+                        <div class="relative overflow-hidden rounded-[2rem] aspect-[4/5] group">
+                            <img src="https://images.pexels.com/photos/34295406/pexels-photo-34295406.jpeg" alt="Sperm Emission" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
+                            <div class="absolute inset-0 bg-gradient-to-t from-black/40 to-transparent opacity-60"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SUMMARY 60: SPERM EMISSION -->
+    <section class="min-h-screen flex items-center justify-center bg-gray-100 py-20 section-summary">
+        <div class="container mx-auto px-6">
+            <div class="bg-white rounded-[3rem] shadow-2xl overflow-hidden max-w-7xl mx-auto flex flex-col md:flex-row relative">
+                <div class="w-full md:w-1/2 h-96 md:h-auto relative overflow-hidden summary-img-wrapper">
+                    <img src="https://images.pexels.com/photos/4154994/pexels-photo-4154994.jpeg" alt="Summary 60" class="absolute inset-0 w-full h-full object-cover summary-img">
+                    <div class="absolute inset-0 bg-primary/10 mix-blend-multiply"></div>
+                </div>
+                <div class="w-full md:w-1/2 p-10 md:p-16 flex flex-col justify-center summary-content">
+                    <h2 class="font-kufi font-bold text-5xl md:text-6xl text-primary mb-10 relative inline-block leading-tight">
+                        خلاصة المسألة
+                        <span class="absolute -bottom-4 right-0 w-32 h-2 bg-accent rounded-full"></span>
+                    </h2>
+                    <p class="font-naskh text-3xl md:text-4xl leading-[5rem] text-gray-600 text-right">
+                        سبب الخلاف هل اسم الجنب ينطلق على الذي أجنب على الجهة غير المعتادة أم ليس ينطلق عليه، والراجح هو <span class="font-bold text-gray-900">القول ١</span> بأنه يجب الغسل عند الخروج بلذة وحديث علي في اشتراط ذلك.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- MAS'ALAH 61: SPERM MOVEMENT -->
+    <section class="min-h-screen bg-gray-50 py-24 flex items-center section-masalah">
+        <div class="container mx-auto px-6 lg:px-12">
+            <div class="mb-12 border-r-8 border-primary pr-8 masalah-header opacity-0 translate-x-10">
+                <h3 class="font-kufi font-bold text-4xl md:text-6xl text-primary leading-tight">
+                    مسألة (٦١) الحكم لو انتقل المني من أصل مجاريه بلذة، ثم خرج في وقت آخر بدون لذة
+                </h3>
+            </div>
+            <div class="flex flex-col lg:flex-row gap-8 lg:gap-12 items-start">
+                <div class="w-full lg:w-[60%] space-y-10 order-2 lg:order-1">
+                    <div class="bg-white rounded-3xl p-10 shadow-lg border border-gray-100 masalah-card opacity-0 translate-y-10">
+                        <h4 class="font-kufi font-bold text-3xl md:text-4xl text-primary mb-8 border-b-2 pb-3 inline-block">الأقوال ونسبتها:</h4>
+                        <div class="font-naskh text-2xl md:text-3xl text-gray-700 leading-[4.5rem] space-y-8">
+                            <p><span class="font-bold text-gray-900">القول ١:</span> يجب أن يغتسل وهو قول الشافعي.</p>
+                            <p><span class="font-bold text-gray-900">القول ٢:</span> لا يجب أن يغتسل وهو قول مالك وأحمد.</p>
+                            <p><span class="font-bold text-gray-900">القول ٣:</span> إن خرج قبل البول يجب أن يغتسل وإلا فلا وهو قول أبو حنيفة.</p>
+                        </div>
+                    </div>
+                    <div class="bg-white rounded-3xl p-10 shadow-lg border border-gray-100 masalah-card opacity-0 translate-y-10">
+                        <h4 class="font-kufi font-bold text-3xl md:text-4xl text-primary mb-8 border-b-2 pb-3 inline-block">الأدلة:</h4>
+                        <div class="font-naskh text-2xl md:text-3xl text-gray-700 leading-[4.5rem] space-y-8">
+                            <div class="flex items-start gap-4">
+                                <span class="text-accent mt-2 text-3xl">✦</span>
+                                <p><span class="font-bold text-gray-900">القول ١:</span> يغلب جانب الخروج بلذة فيكون حكمه حكم الخروج بلذة فيجب فيه الغسل.</p>
+                            </div>
+                            <div class="flex items-start gap-4">
+                                <span class="text-accent mt-2 text-3xl">✦</span>
+                                <p><span class="font-bold text-gray-900">القول ٢:</span> يغلب جانب الخروج بغير لذة فلا يجب فيه الغسل.</p>
+                            </div>
+                            <div class="flex items-start gap-4">
+                                <span class="text-accent mt-2 text-3xl">✦</span>
+                                <p><span class="font-bold text-gray-900">القول ٣:</span> إن خرج قبل البول فهو مني، وقد خرج بلذة في نقلته، وإن خرج بعد البول فهو أشبه بالودي.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="w-full lg:w-[40%] order-1 lg:order-2 sticky top-10 masalah-image opacity-0 scale-95">
+                    <div class="bg-white p-3 rounded-[2.5rem] shadow-2xl rotate-1 hover:rotate-0 transition-transform duration-500">
+                        <div class="relative overflow-hidden rounded-[2rem] aspect-[4/5] group">
+                            <img src="https://images.pexels.com/photos/2736543/pexels-photo-2736543.jpeg" alt="Sperm Movement" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
+                            <div class="absolute inset-0 bg-gradient-to-t from-black/40 to-transparent opacity-60"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SUMMARY 61: SPERM MOVEMENT -->
+    <section class="min-h-screen flex items-center justify-center bg-gray-100 py-20 section-summary">
+        <div class="container mx-auto px-6">
+            <div class="bg-white rounded-[3rem] shadow-2xl overflow-hidden max-w-7xl mx-auto flex flex-col md:flex-row relative">
+                <div class="w-full md:w-1/2 h-96 md:h-auto relative overflow-hidden summary-img-wrapper">
+                    <img src="https://images.pexels.com/photos/4210341/pexels-photo-4210341.jpeg" alt="Summary 61" class="absolute inset-0 w-full h-full object-cover summary-img">
+                    <div class="absolute inset-0 bg-primary/10 mix-blend-multiply"></div>
+                </div>
+                <div class="w-full md:w-1/2 p-10 md:p-16 flex flex-col justify-center summary-content">
+                    <h2 class="font-kufi font-bold text-5xl md:text-6xl text-primary mb-10 relative inline-block leading-tight">
+                        خلاصة المسألة
+                        <span class="absolute -bottom-4 right-0 w-32 h-2 bg-accent rounded-full"></span>
+                    </h2>
+                    <p class="font-naskh text-3xl md:text-4xl leading-[5rem] text-gray-600 text-right">
+                        سبب الخلاف ما الذي يغلب في صفة خروج المني حال اللذة أو حال عدم اللذة، والراجح هو <span class="font-bold text-gray-900">القول ٢</span> بأنه لا يجب الغسل تغليبا لجانب الخروج بغير لذة.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ######################################################## -->
+    <!-- CHAPTER 7: RULES OF JANABAH AND HAIDH -->
+    <!-- ######################################################## -->
+
+    <!-- CHAPTER 7 OPENING -->
+    <section class="relative h-screen w-full flex items-center justify-center overflow-hidden section-chapter">
+        <div class="absolute inset-0 z-0">
+            <img src="https://images.pexels.com/photos/1358912/pexels-photo-1358912.jpeg" 
+                 alt="Chapter 7 Cover" 
+                 class="w-full h-full object-cover filter sepia-[0.3] brightness-75 chapter-bg">
+            <div class="absolute inset-0 bg-amber-900/40 mix-blend-multiply"></div>
+        </div>
+        <div class="relative z-10 text-center px-4">
+            <h2 class="font-kufi font-bold text-5xl md:text-7xl lg:text-8xl text-white drop-shadow-lg chapter-title opacity-0 scale-90">
+                أحكام الجنابة والحيض
+            </h2>
+            <div class="mt-6 w-1/3 mx-auto border-b border-white/50 chapter-line w-0"></div>
+        </div>
+    </section>
+
+    <!-- MAS'ALAH 62: JUNUB IN MOSQUE -->
+    <section class="min-h-screen bg-gray-50 py-24 flex items-center section-masalah">
+        <div class="container mx-auto px-6 lg:px-12">
+            <div class="mb-12 border-r-8 border-primary pr-8 masalah-header opacity-0 translate-x-10">
+                <h3 class="font-kufi font-bold text-4xl md:text-6xl text-primary leading-tight">
+                    مسألة (٦٢) حكم دخول المسجد للجنب
+                </h3>
+            </div>
+            <div class="flex flex-col lg:flex-row gap-8 lg:gap-12 items-start">
+                <div class="w-full lg:w-[60%] space-y-10 order-2 lg:order-1">
+                    <div class="bg-white rounded-3xl p-10 shadow-lg border border-gray-100 masalah-card opacity-0 translate-y-10">
+                        <h4 class="font-kufi font-bold text-3xl md:text-4xl text-primary mb-8 border-b-2 pb-3 inline-block">الأقوال ونسبتها:</h4>
+                        <div class="font-naskh text-2xl md:text-3xl text-gray-700 leading-[4.5rem] space-y-8">
+                            <p><span class="font-bold text-gray-900">القول ١:</span> يمنع الجنب من دخول المسجد بإطلاق وهو قول أبو حنيفة ومالك.</p>
+                            <p><span class="font-bold text-gray-900">القول ٢:</span> يجوز للجنب العبور في المسجد دون الإقامة فيه وهو قول الشافعي وأحمد.</p>
+                            <p><span class="font-bold text-gray-900">القول ٣:</span> يباح للجنب دخول المسجد وهو قول داود.</p>
+                        </div>
+                    </div>
+                    <div class="bg-white rounded-3xl p-10 shadow-lg border border-gray-100 masalah-card opacity-0 translate-y-10">
+                        <h4 class="font-kufi font-bold text-3xl md:text-4xl text-primary mb-8 border-b-2 pb-3 inline-block">الأدلة:</h4>
+                        <div class="font-naskh text-2xl md:text-3xl text-gray-700 leading-[4.5rem] space-y-8">
+                            <div class="flex items-start gap-4">
+                                <span class="text-accent mt-2 text-3xl">✦</span>
+                                <p><span class="font-bold text-gray-900">القول ١:</span> قوله تعالى ﴿وَلَا جُنُبًا إِلَّا عَابِرِي سَبِيلٍ﴾ الآية فيها محذوف تقديره موضع الصلاة أي لا تقربوا موضع الصلاة.</p>
+                            </div>
+                            <div class="flex items-start gap-4">
+                                <span class="text-accent mt-2 text-3xl">✦</span>
+                                <p><span class="font-bold text-gray-900">القول ٢:</span> قوله تعالى ﴿وَلَا جُنُبًا إِلَّا عَابِرِي سَبِيلٍ﴾ استثنى الله عابر السبيل من النهي عن قرب موضع الصلاة وعابر السبيل هو المسافر.</p>
+                            </div>
+                            <div class="flex items-start gap-4">
+                                <span class="text-accent mt-2 text-3xl">✦</span>
+                                <p><span class="font-bold text-gray-900">القول ٣:</span> ظاهر ما روي عنه صلى الله عليه وسلم أنه قال لا أحل المسجد لجنب ولا لحائض حديث ضعيف والأصل الإباحة.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="w-full lg:w-[40%] order-1 lg:order-2 sticky top-10 masalah-image opacity-0 scale-95">
+                    <div class="bg-white p-3 rounded-[2.5rem] shadow-2xl rotate-1 hover:rotate-0 transition-transform duration-500">
+                        <div class="relative overflow-hidden rounded-[2rem] aspect-[4/5] group">
+                            <img src="https://images.pexels.com/photos/31565685/pexels-photo-31565685.jpeg" alt="Junub in Mosque" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
+                            <div class="absolute inset-0 bg-gradient-to-t from-black/40 to-transparent opacity-60"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SUMMARY 62: JUNUB IN MOSQUE -->
+    <section class="min-h-screen flex items-center justify-center bg-gray-100 py-20 section-summary">
+        <div class="container mx-auto px-6">
+            <div class="bg-white rounded-[3rem] shadow-2xl overflow-hidden max-w-7xl mx-auto flex flex-col md:flex-row relative">
+                <div class="w-full md:w-1/2 h-96 md:h-auto relative overflow-hidden summary-img-wrapper">
+                    <img src="https://images.pexels.com/photos/29343431/pexels-photo-29343431.jpeg" alt="Summary 62" class="absolute inset-0 w-full h-full object-cover summary-img">
+                    <div class="absolute inset-0 bg-primary/10 mix-blend-multiply"></div>
+                </div>
+                <div class="w-full md:w-1/2 p-10 md:p-16 flex flex-col justify-center summary-content">
+                    <h2 class="font-kufi font-bold text-5xl md:text-6xl text-primary mb-10 relative inline-block leading-tight">
+                        خلاصة المسألة
+                        <span class="absolute -bottom-4 right-0 w-32 h-2 bg-accent rounded-full"></span>
+                    </h2>
+                    <p class="font-naskh text-3xl md:text-4xl leading-[5rem] text-gray-600 text-right">
+                        سبب الخلاف هو تردد قوله تعالى ﴿يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُواْ لَا تَقۡرَبُواْ ٱلصَّلَوٰةَ﴾ هل فيه محذوف مقدر أم لا، والراجح هو <span class="font-bold text-gray-900">القول ٢</span> بأنه يباح العبور للمسجد للجنب لظاهر الآية فالمرور مخصوص بالآية ولأنه فعل الصحابة.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- MAS'ALAH 63: TOUCHING MUSHAF FOR JUNUB -->
+    <section class="min-h-screen bg-gray-50 py-24 flex items-center section-masalah">
+        <div class="container mx-auto px-6 lg:px-12">
+            <div class="mb-12 border-r-8 border-primary pr-8 masalah-header opacity-0 translate-x-10">
+                <h3 class="font-kufi font-bold text-4xl md:text-6xl text-primary leading-tight">
+                    مسألة (٦٣) حكم مس المصحف للجنب
+                </h3>
+            </div>
+            <div class="flex flex-col lg:flex-row gap-8 lg:gap-12 items-start">
+                <div class="w-full lg:w-[60%] space-y-10 order-2 lg:order-1">
+                    <div class="bg-white rounded-3xl p-10 shadow-lg border border-gray-100 masalah-card opacity-0 translate-y-10">
+                        <h4 class="font-kufi font-bold text-3xl md:text-4xl text-primary mb-8 border-b-2 pb-3 inline-block">الأقوال ونسبتها:</h4>
+                        <div class="font-naskh text-2xl md:text-3xl text-gray-700 leading-[4.5rem] space-y-8">
+                            <p><span class="font-bold text-gray-900">القول ١:</span> يمنع الجنب من مس المصحف وهو قول الجمهور.</p>
+                            <p><span class="font-bold text-gray-900">القول ٢:</span> يجوز مس المصحف للجنب وهو قول داود.</p>
+                        </div>
+                    </div>
+                    <div class="bg-white rounded-3xl p-10 shadow-lg border border-gray-100 masalah-card opacity-0 translate-y-10">
+                        <h4 class="font-kufi font-bold text-3xl md:text-4xl text-primary mb-8 border-b-2 pb-3 inline-block">الأدلة:</h4>
+                        <div class="font-naskh text-2xl md:text-3xl text-gray-700 leading-[4.5rem] space-y-8">
+                            <div class="flex items-start gap-4">
+                                <span class="text-accent mt-2 text-3xl">✦</span>
+                                <p><span class="font-bold text-gray-900">القول ١:</span> قوله تعالى ﴿لَّا يَمَسُّهُۥٓ إِلَّا ٱلۡمُطَهَّرُونَ﴾ المطهرون هم بنو آدم والخبر في الآية للنهي.</p>
+                            </div>
+                            <div class="flex items-start gap-4">
+                                <span class="text-accent mt-2 text-3xl">✦</span>
+                                <p><span class="font-bold text-gray-900">القول ٢:</span> قوله تعالى ﴿لَّا يَمَسُّهُۥٓ إِلَّا ٱلۡمُطَهَّرُونَ﴾ المطهرون هم الملائكة والآية فيها إخبار وليس نهيا.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="w-full lg:w-[40%] order-1 lg:order-2 sticky top-10 masalah-image opacity-0 scale-95">
+                    <div class="bg-white p-3 rounded-[2.5rem] shadow-2xl rotate-1 hover:rotate-0 transition-transform duration-500">
+                        <div class="relative overflow-hidden rounded-[2rem] aspect-[4/5] group">
+                            <img src="https://images.pexels.com/photos/28716476/pexels-photo-28716476.jpeg" alt="Touching Mushaf Junub" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
+                            <div class="absolute inset-0 bg-gradient-to-t from-black/40 to-transparent opacity-60"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SUMMARY 63: TOUCHING MUSHAF FOR JUNUB -->
+    <section class="min-h-screen flex items-center justify-center bg-gray-100 py-20 section-summary">
+        <div class="container mx-auto px-6">
+            <div class="bg-white rounded-[3rem] shadow-2xl overflow-hidden max-w-7xl mx-auto flex flex-col md:flex-row relative">
+                <div class="w-full md:w-1/2 h-96 md:h-auto relative overflow-hidden summary-img-wrapper">
+                    <img src="https://images.pexels.com/photos/10206732/pexels-photo-10206732.jpeg" alt="Summary 63" class="absolute inset-0 w-full h-full object-cover summary-img">
+                    <div class="absolute inset-0 bg-primary/10 mix-blend-multiply"></div>
+                </div>
+                <div class="w-full md:w-1/2 p-10 md:p-16 flex flex-col justify-center summary-content">
+                    <h2 class="font-kufi font-bold text-5xl md:text-6xl text-primary mb-10 relative inline-block leading-tight">
+                        خلاصة المسألة
+                        <span class="absolute -bottom-4 right-0 w-32 h-2 bg-accent rounded-full"></span>
+                    </h2>
+                    <p class="font-naskh text-3xl md:text-4xl leading-[5rem] text-gray-600 text-right">
+                        سبب الخلاف تردد مفهوم قوله تعالى ﴿لَّا يَمَسُّهُۥٓ إِلَّا ٱلۡمُطَهَّرُونَ﴾، والراجح هو <span class="font-bold text-gray-900">القول ١</span> بمنع الجنب من مس المصحف لظاهر الآية ولأنه لا يجوز مس القرآن بغير وضوء فمن باب أولى منع مسه للجنب.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- MAS'ALAH 64: READING QURAN FOR JUNUB -->
+    <section class="min-h-screen bg-gray-50 py-24 flex items-center section-masalah">
+        <div class="container mx-auto px-6 lg:px-12">
+            <div class="mb-12 border-r-8 border-primary pr-8 masalah-header opacity-0 translate-x-10">
+                <h3 class="font-kufi font-bold text-4xl md:text-6xl text-primary leading-tight">
+                    مسألة (٦٤) حكم قراءة القرآن للجنب
+                </h3>
+            </div>
+            <div class="flex flex-col lg:flex-row gap-8 lg:gap-12 items-start">
+                <div class="w-full lg:w-[60%] space-y-10 order-2 lg:order-1">
+                    <div class="bg-white rounded-3xl p-10 shadow-lg border border-gray-100 masalah-card opacity-0 translate-y-10">
+                        <h4 class="font-kufi font-bold text-3xl md:text-4xl text-primary mb-8 border-b-2 pb-3 inline-block">الأقوال ونسبتها:</h4>
+                        <div class="font-naskh text-2xl md:text-3xl text-gray-700 leading-[4.5rem] space-y-8">
+                            <p><span class="font-bold text-gray-900">القول ١:</span> يمنع الجنب من قراءة القرآن وهو قول الجمهور.</p>
+                            <p><span class="font-bold text-gray-900">القول ٢:</span> يجوز للجنب قراءة القرآن وهو قول داود وابن المنذر.</p>
+                        </div>
+                    </div>
+                    <div class="bg-white rounded-3xl p-10 shadow-lg border border-gray-100 masalah-card opacity-0 translate-y-10">
+                        <h4 class="font-kufi font-bold text-3xl md:text-4xl text-primary mb-8 border-b-2 pb-3 inline-block">الأدلة:</h4>
+                        <div class="font-naskh text-2xl md:text-3xl text-gray-700 leading-[4.5rem] space-y-8">
+                            <div class="flex items-start gap-4">
+                                <span class="text-accent mt-2 text-3xl">✦</span>
+                                <p><span class="font-bold text-gray-900">القول ١:</span> حديث علي رضي الله عنه قال كان صلى الله عليه وسلم لا يحجزه من قراءة القرآن شيء إلا الجنابة.</p>
+                            </div>
+                            <div class="flex items-start gap-4">
+                                <span class="text-accent mt-2 text-3xl">✦</span>
+                                <p><span class="font-bold text-gray-900">القول ٢:</span> حديث عائشة رضي الله عنها كان رسول الله صلى الله عليه وسلم يذكر الله على كل أحيانه.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="w-full lg:w-[40%] order-1 lg:order-2 sticky top-10 masalah-image opacity-0 scale-95">
+                    <div class="bg-white p-3 rounded-[2.5rem] shadow-2xl rotate-1 hover:rotate-0 transition-transform duration-500">
+                        <div class="relative overflow-hidden rounded-[2rem] aspect-[4/5] group">
+                            <img src="https://images.pexels.com/photos/6873685/pexels-photo-6873685.jpeg" alt="Reading Quran Junub" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
+                            <div class="absolute inset-0 bg-gradient-to-t from-black/40 to-transparent opacity-60"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SUMMARY 64: READING QURAN FOR JUNUB -->
+    <section class="min-h-screen flex items-center justify-center bg-gray-100 py-20 section-summary">
+        <div class="container mx-auto px-6">
+            <div class="bg-white rounded-[3rem] shadow-2xl overflow-hidden max-w-7xl mx-auto flex flex-col md:flex-row relative">
+                <div class="w-full md:w-1/2 h-96 md:h-auto relative overflow-hidden summary-img-wrapper">
+                    <img src="https://images.pexels.com/photos/15979754/pexels-photo-15979754.jpeg" alt="Summary 64" class="absolute inset-0 w-full h-full object-cover summary-img">
+                    <div class="absolute inset-0 bg-primary/10 mix-blend-multiply"></div>
+                </div>
+                <div class="w-full md:w-1/2 p-10 md:p-16 flex flex-col justify-center summary-content">
+                    <h2 class="font-kufi font-bold text-5xl md:text-6xl text-primary mb-10 relative inline-block leading-tight">
+                        خلاصة المسألة
+                        <span class="absolute -bottom-4 right-0 w-32 h-2 bg-accent rounded-full"></span>
+                    </h2>
+                    <p class="font-naskh text-3xl md:text-4xl leading-[5rem] text-gray-600 text-right">
+                        سبب الخلاف الاحتمال المتطرق لحديث كان صلى الله عليه وسلم لا يمنعه من قراءة القرآن شيء إلا الجنابة، والراجح هو <span class="font-bold text-gray-900">القول ١</span> بمنع الجنب من قراءة القرآن لأثر علي رضي الله عنه ولأن ذلك من باب تعظيم كلام الله عز وجل.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ######################################################## -->
+    <!-- CHAPTER 8: SIGNS OF BLOOD TRANSFER (HAIDH) -->
+    <!-- ######################################################## -->
+
+    <!-- CHAPTER 8 OPENING -->
+    <section class="relative h-screen w-full flex items-center justify-center overflow-hidden section-chapter">
+        <div class="absolute inset-0 z-0">
+            <img src="https://images.pexels.com/photos/6757560/pexels-photo-6757560.jpeg" 
+                 alt="Chapter 8 Cover" 
+                 class="w-full h-full object-cover filter sepia-[0.3] brightness-75 chapter-bg">
+            <div class="absolute inset-0 bg-amber-900/40 mix-blend-multiply"></div>
+        </div>
+        <div class="relative z-10 text-center px-4">
+            <h2 class="font-kufi font-bold text-5xl md:text-7xl lg:text-8xl text-white drop-shadow-lg chapter-title opacity-0 scale-90">
+                علامات انتقال الدماء
+            </h2>
+            <div class="mt-6 w-1/3 mx-auto border-b border-white/50 chapter-line w-0"></div>
+        </div>
+    </section>
+
+    <!-- MAS'ALAH 66: MAX HAIDH -->
+    <section class="min-h-screen bg-gray-50 py-24 flex items-center section-masalah">
+        <div class="container mx-auto px-6 lg:px-12">
+            <div class="mb-12 border-r-8 border-primary pr-8 masalah-header opacity-0 translate-x-10">
+                <h3 class="font-kufi font-bold text-4xl md:text-6xl text-primary leading-tight">
+                    مسألة (٦٦) أكثر أيام الحيض
+                </h3>
+            </div>
+            <div class="flex flex-col lg:flex-row gap-8 lg:gap-12 items-start">
+                <div class="w-full lg:w-[60%] space-y-10 order-2 lg:order-1">
+                    <div class="bg-white rounded-3xl p-10 shadow-lg border border-gray-100 masalah-card opacity-0 translate-y-10">
+                        <h4 class="font-kufi font-bold text-3xl md:text-4xl text-primary mb-8 border-b-2 pb-3 inline-block">الأقوال ونسبتها:</h4>
+                        <div class="font-naskh text-2xl md:text-3xl text-gray-700 leading-[4.5rem] space-y-8">
+                            <p><span class="font-bold text-gray-900">القول ١:</span> أكثر أيام الحيض ١٥ يوما وهو قول مالك والشافعي وأحمد.</p>
+                            <p><span class="font-bold text-gray-900">القول ٢:</span> أكثر أيام الحيض ١٠ أيام وهو قول أبو حنيفة.</p>
+                        </div>
+                    </div>
+                    <div class="bg-white rounded-3xl p-10 shadow-lg border border-gray-100 masalah-card opacity-0 translate-y-10">
+                        <h4 class="font-kufi font-bold text-3xl md:text-4xl text-primary mb-8 border-b-2 pb-3 inline-block">الأدلة:</h4>
+                        <div class="font-naskh text-2xl md:text-3xl text-gray-700 leading-[4.5rem] space-y-8">
+                            <div class="flex items-start gap-4">
+                                <span class="text-accent mt-2 text-3xl">✦</span>
+                                <p><span class="font-bold text-gray-900">القول ١:</span> قال عطاء الحيض من يوم إلى خمس عشرة.</p>
+                            </div>
+                            <div class="flex items-start gap-4">
+                                <span class="text-accent mt-2 text-3xl">✦</span>
+                                <p><span class="font-bold text-gray-900">القول ٢:</span> حديث واثلة بن الأسقع أن النبي صلى الله عليه وسلم قال أقل الحيض ثلاثة أيام وأكثره عشرة أيام.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="w-full lg:w-[40%] order-1 lg:order-2 sticky top-10 masalah-image opacity-0 scale-95">
+                    <div class="bg-white p-3 rounded-[2.5rem] shadow-2xl rotate-1 hover:rotate-0 transition-transform duration-500">
+                        <div class="relative overflow-hidden rounded-[2rem] aspect-[4/5] group">
+                            <img src="https://images.pexels.com/photos/10615866/pexels-photo-10615866.jpeg" alt="Max Haidh" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
+                            <div class="absolute inset-0 bg-gradient-to-t from-black/40 to-transparent opacity-60"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SUMMARY 66: MAX HAIDH -->
+    <section class="min-h-screen flex items-center justify-center bg-gray-100 py-20 section-summary">
+        <div class="container mx-auto px-6">
+            <div class="bg-white rounded-[3rem] shadow-2xl overflow-hidden max-w-7xl mx-auto flex flex-col md:flex-row relative">
+                <div class="w-full md:w-1/2 h-96 md:h-auto relative overflow-hidden summary-img-wrapper">
+                    <img src="https://images.pexels.com/photos/10615858/pexels-photo-10615858.jpeg" alt="Summary 66" class="absolute inset-0 w-full h-full object-cover summary-img">
+                    <div class="absolute inset-0 bg-primary/10 mix-blend-multiply"></div>
+                </div>
+                <div class="w-full md:w-1/2 p-10 md:p-16 flex flex-col justify-center summary-content">
+                    <h2 class="font-kufi font-bold text-5xl md:text-6xl text-primary mb-10 relative inline-block leading-tight">
+                        خلاصة المسألة
+                        <span class="absolute -bottom-4 right-0 w-32 h-2 bg-accent rounded-full"></span>
+                    </h2>
+                    <p class="font-naskh text-3xl md:text-4xl leading-[5rem] text-gray-600 text-right">
+                        سبب الخلاف أنه لا دليل من السنة على مدة الحيض ولا مستند له إلا التجربة والعادة وكل حدد أكثر الحيض على ما أوقفته التجربة عليه، والراجح هو <span class="font-bold text-gray-900">القول ١</span> بأن أكثر أيام الحيض ١٥ يوما لأنه لم يصح حديث في تحديد المدة فيرجع للعادة.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- MAS'ALAH 68: MIN TUHR -->
+    <section class="min-h-screen bg-gray-50 py-24 flex items-center section-masalah">
+        <div class="container mx-auto px-6 lg:px-12">
+            <div class="mb-12 border-r-8 border-primary pr-8 masalah-header opacity-0 translate-x-10">
+                <h3 class="font-kufi font-bold text-4xl md:text-6xl text-primary leading-tight">
+                    مسألة (٦٨) أقل أيام الطهر
+                </h3>
+            </div>
+            <div class="flex flex-col lg:flex-row gap-8 lg:gap-12 items-start">
+                <div class="w-full lg:w-[60%] space-y-10 order-2 lg:order-1">
+                    <div class="bg-white rounded-3xl p-10 shadow-lg border border-gray-100 masalah-card opacity-0 translate-y-10">
+                        <h4 class="font-kufi font-bold text-3xl md:text-4xl text-primary mb-8 border-b-2 pb-3 inline-block">الأقوال ونسبتها:</h4>
+                        <div class="font-naskh text-2xl md:text-3xl text-gray-700 leading-[4.5rem] space-y-8">
+                            <p><span class="font-bold text-gray-900">القول ١:</span> أقل الطهر ١٥ يوما وهو قول أبو حنيفة ومالك والشافعي.</p>
+                            <p><span class="font-bold text-gray-900">القول ٢:</span> أقل الطهر ١٣ يوما وهو رواية عن مالك وقول أحمد.</p>
+                        </div>
+                    </div>
+                    <div class="bg-white rounded-3xl p-10 shadow-lg border border-gray-100 masalah-card opacity-0 translate-y-10">
+                        <h4 class="font-kufi font-bold text-3xl md:text-4xl text-primary mb-8 border-b-2 pb-3 inline-block">الأدلة:</h4>
+                        <div class="font-naskh text-2xl md:text-3xl text-gray-700 leading-[4.5rem] space-y-8">
+                            <div class="flex items-start gap-4">
+                                <span class="text-accent mt-2 text-3xl">✦</span>
+                                <p><span class="font-bold text-gray-900">القول ١:</span> لم يرد في الشرع حد لأقل الطهر فيرجع للعرف والعادة في ذلك.</p>
+                            </div>
+                            <div class="flex items-start gap-4">
+                                <span class="text-accent mt-2 text-3xl">✦</span>
+                                <p><span class="font-bold text-gray-900">القول ٢:</span> قصة المرأة التي جاءت لعلي وقد طلقها زوجها فزعمت أنها حاضت في شهر ثلاث حيض وشهدت لها بطانة أهلها.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="w-full lg:w-[40%] order-1 lg:order-2 sticky top-10 masalah-image opacity-0 scale-95">
+                    <div class="bg-white p-3 rounded-[2.5rem] shadow-2xl rotate-1 hover:rotate-0 transition-transform duration-500">
+                        <div class="relative overflow-hidden rounded-[2rem] aspect-[4/5] group">
+                            <img src="https://images.pexels.com/photos/3520799/pexels-photo-3520799.jpeg" alt="Min Tuhr" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
+                            <div class="absolute inset-0 bg-gradient-to-t from-black/40 to-transparent opacity-60"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SUMMARY 68: MIN TUHR -->
+    <section class="min-h-screen flex items-center justify-center bg-gray-100 py-20 section-summary">
+        <div class="container mx-auto px-6">
+            <div class="bg-white rounded-[3rem] shadow-2xl overflow-hidden max-w-7xl mx-auto flex flex-col md:flex-row relative">
+                <div class="w-full md:w-1/2 h-96 md:h-auto relative overflow-hidden summary-img-wrapper">
+                    <img src="https://images.pexels.com/photos/12399366/pexels-photo-12399366.jpeg" alt="Summary 68" class="absolute inset-0 w-full h-full object-cover summary-img">
+                    <div class="absolute inset-0 bg-primary/10 mix-blend-multiply"></div>
+                </div>
+                <div class="w-full md:w-1/2 p-10 md:p-16 flex flex-col justify-center summary-content">
+                    <h2 class="font-kufi font-bold text-5xl md:text-6xl text-primary mb-10 relative inline-block leading-tight">
+                        خلاصة المسألة
+                        <span class="absolute -bottom-4 right-0 w-32 h-2 bg-accent rounded-full"></span>
+                    </h2>
+                    <p class="font-naskh text-3xl md:text-4xl leading-[5rem] text-gray-600 text-right">
+                        سبب الخلاف لا دليل من السنة على مدة الطهر ولا مستند له إلا التجربة والعادة، والراجح هو <span class="font-bold text-gray-900">القول ١</span> بأن أقل الطهر ١٥ يوما بناء على ترجيح أن أكثر أيام الحيض ١٥ يوما والله أعلم.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- MAS'ALAH 77: SIGN OF PURITY -->
+    <section class="min-h-screen bg-gray-50 py-24 flex items-center section-masalah">
+        <div class="container mx-auto px-6 lg:px-12">
+            <div class="mb-12 border-r-8 border-primary pr-8 masalah-header opacity-0 translate-x-10">
+                <h3 class="font-kufi font-bold text-4xl md:text-6xl text-primary leading-tight">
+                    مسألة (٧٧) ما علامة الطهر من الحيض
+                </h3>
+            </div>
+            <div class="flex flex-col lg:flex-row gap-8 lg:gap-12 items-start">
+                <div class="w-full lg:w-[60%] space-y-10 order-2 lg:order-1">
+                    <div class="bg-white rounded-3xl p-10 shadow-lg border border-gray-100 masalah-card opacity-0 translate-y-10">
+                        <h4 class="font-kufi font-bold text-3xl md:text-4xl text-primary mb-8 border-b-2 pb-3 inline-block">الأقوال ونسبتها:</h4>
+                        <div class="font-naskh text-2xl md:text-3xl text-gray-700 leading-[4.5rem] space-y-8">
+                            <p><span class="font-bold text-gray-900">القول ١:</span> بأي علامة تظهر انقطاع الدم سواء بجفاف المحل أو بخروج الماء الأبيض وهو قول أبو حنيفة والشافعي وأحمد وابن حبيب.</p>
+                            <p><span class="font-bold text-gray-900">القول ٢:</span> إذا كانت المرأة ممن ترى القصة البيضاء فلا تطهر حتى تراها وهو مشهور مذهب مالك.</p>
+                        </div>
+                    </div>
+                    <div class="bg-white rounded-3xl p-10 shadow-lg border border-gray-100 masalah-card opacity-0 translate-y-10">
+                        <h4 class="font-kufi font-bold text-3xl md:text-4xl text-primary mb-8 border-b-2 pb-3 inline-block">الأدلة:</h4>
+                        <div class="font-naskh text-2xl md:text-3xl text-gray-700 leading-[4.5rem] space-y-8">
+                            <div class="flex items-start gap-4">
+                                <span class="text-accent mt-2 text-3xl">✦</span>
+                                <p><span class="font-bold text-gray-900">القول ١:</span> المطلوب التأكد من انقطاع الدم بأي طريقة كانت لأنه المقصود.</p>
+                            </div>
+                            <div class="flex items-start gap-4">
+                                <span class="text-accent mt-2 text-3xl">✦</span>
+                                <p><span class="font-bold text-gray-900">القول ٢:</span> العادة محكمة فيراعى في كيفية التأكد من انقطاع الدم ما اعتادت عليه المرأة.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="w-full lg:w-[40%] order-1 lg:order-2 sticky top-10 masalah-image opacity-0 scale-95">
+                    <div class="bg-white p-3 rounded-[2.5rem] shadow-2xl rotate-1 hover:rotate-0 transition-transform duration-500">
+                        <div class="relative overflow-hidden rounded-[2rem] aspect-[4/5] group">
+                            <img src="https://images.pexels.com/photos/6757687/pexels-photo-6757687.jpeg" alt="Sign of Purity" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
+                            <div class="absolute inset-0 bg-gradient-to-t from-black/40 to-transparent opacity-60"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SUMMARY 77: SIGN OF PURITY -->
+    <section class="min-h-screen flex items-center justify-center bg-gray-100 py-20 section-summary">
+        <div class="container mx-auto px-6">
+            <div class="bg-white rounded-[3rem] shadow-2xl overflow-hidden max-w-7xl mx-auto flex flex-col md:flex-row relative">
+                <div class="w-full md:w-1/2 h-96 md:h-auto relative overflow-hidden summary-img-wrapper">
+                    <img src="https://images.pexels.com/photos/14716059/pexels-photo-14716059.jpeg" alt="Summary 77" class="absolute inset-0 w-full h-full object-cover summary-img">
+                    <div class="absolute inset-0 bg-primary/10 mix-blend-multiply"></div>
+                </div>
+                <div class="w-full md:w-1/2 p-10 md:p-16 flex flex-col justify-center summary-content">
+                    <h2 class="font-kufi font-bold text-5xl md:text-6xl text-primary mb-10 relative inline-block leading-tight">
+                        خلاصة المسألة
+                        <span class="absolute -bottom-4 right-0 w-32 h-2 bg-accent rounded-full"></span>
+                    </h2>
+                    <p class="font-naskh text-3xl md:text-4xl leading-[5rem] text-gray-600 text-right">
+                        سبب الخلاف من الفقهاء من راعى العادة ومنهم من راعى انقطاع الدم، والراجح هو <span class="font-bold text-gray-900">القول ١</span> بأن انقطاع الدم بأي علامة هو المقصود لأن القصة البيضاء ليست فارقا بين من ليست عادتها خروج ذلك وبين من عادتها خروج ذلك.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ######################################################## -->
+    <!-- CHAPTER 9: THAHARAH FROM NAJAS (NEW) -->
+    <!-- ######################################################## -->
+
+    <!-- CHAPTER 9 OPENING -->
+    <section class="relative h-screen w-full flex items-center justify-center overflow-hidden section-chapter">
+        <div class="absolute inset-0 z-0">
+            <img src="https://images.pexels.com/photos/1390556/pexels-photo-1390556.jpeg" 
+                 alt="Chapter 9 Cover" 
+                 class="w-full h-full object-cover filter sepia-[0.3] brightness-75 chapter-bg">
+            <div class="absolute inset-0 bg-amber-900/40 mix-blend-multiply"></div>
+        </div>
+        <div class="relative z-10 text-center px-4">
+            <h2 class="font-kufi font-bold text-5xl md:text-7xl lg:text-8xl text-white drop-shadow-lg chapter-title opacity-0 scale-90">
+                الطهارة من النجس
+            </h2>
+            <div class="mt-6 w-1/3 mx-auto border-b border-white/50 chapter-line w-0"></div>
+        </div>
+    </section>
+
+    <!-- MAS'ALAH 104: FISH BLOOD -->
+    <section class="min-h-screen bg-gray-50 py-24 flex items-center section-masalah">
+        <div class="container mx-auto px-6 lg:px-12">
+            <div class="mb-12 border-r-8 border-primary pr-8 masalah-header opacity-0 translate-x-10">
+                <h3 class="font-kufi font-bold text-4xl md:text-6xl text-primary leading-tight">
+                    مسألة (١٠٤) حكم طهارة دم السمك
+                </h3>
+            </div>
+            <div class="flex flex-col lg:flex-row gap-8 lg:gap-12 items-start">
+                <div class="w-full lg:w-[60%] space-y-10 order-2 lg:order-1">
+                    <div class="bg-white rounded-3xl p-10 shadow-lg border border-gray-100 masalah-card opacity-0 translate-y-10">
+                        <h4 class="font-kufi font-bold text-3xl md:text-4xl text-primary mb-8 border-b-2 pb-3 inline-block">الأقوال ونسبتها:</h4>
+                        <div class="font-naskh text-2xl md:text-3xl text-gray-700 leading-[4.5rem] space-y-8">
+                            <p><span class="font-bold text-gray-900">القول ١:</span> دم السمك طاهر وهو قول أبو حنيفة ومالك (في المشهور) والشافعي (في وجه) وأحمد.</p>
+                            <p><span class="font-bold text-gray-900">القول ٢:</span> دم السمك نجس وهو قول مالك (في رواية) والشافعي (في الأصح) وأحمد (في رواية).</p>
+                        </div>
+                    </div>
+                    <div class="bg-white rounded-3xl p-10 shadow-lg border border-gray-100 masalah-card opacity-0 translate-y-10">
+                        <h4 class="font-kufi font-bold text-3xl md:text-4xl text-primary mb-8 border-b-2 pb-3 inline-block">الأدلة:</h4>
+                        <div class="font-naskh text-2xl md:text-3xl text-gray-700 leading-[4.5rem] space-y-8">
+                            <div class="flex items-start gap-4">
+                                <span class="text-accent mt-2 text-3xl">✦</span>
+                                <p><span class="font-bold text-gray-900">القول ١:</span> قوله صلى الله عليه وسلم: (أحلت لنا ميتتان ودمان، فأما الميتتان فالحوت والجراد، وأما الدمان فالكبد والطحال).</p>
+                            </div>
+                            <div class="flex items-start gap-4">
+                                <span class="text-accent mt-2 text-3xl">✦</span>
+                                <p><span class="font-bold text-gray-900">القول ٢:</span> عموم قوله تعالى ﴿حُرِّمَتْ عَلَيْكُمُ الْمَيْتَةُ وَالدَّمُ وَلَحْمُ الْخِنزِيرِ﴾ هذا عام ولم يفرق بين دم وآخر.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="w-full lg:w-[40%] order-1 lg:order-2 sticky top-10 masalah-image opacity-0 scale-95">
+                    <div class="bg-white p-3 rounded-[2.5rem] shadow-2xl rotate-1 hover:rotate-0 transition-transform duration-500">
+                        <div class="relative overflow-hidden rounded-[2rem] aspect-[4/5] group">
+                            <img src="https://images.pexels.com/photos/8352014/pexels-photo-8352014.jpeg" alt="Fish Blood" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
+                            <div class="absolute inset-0 bg-gradient-to-t from-black/40 to-transparent opacity-60"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SUMMARY 104: FISH BLOOD -->
+    <section class="min-h-screen flex items-center justify-center bg-gray-100 py-20 section-summary">
+        <div class="container mx-auto px-6">
+            <div class="bg-white rounded-[3rem] shadow-2xl overflow-hidden max-w-7xl mx-auto flex flex-col md:flex-row relative">
+                <div class="w-full md:w-1/2 h-96 md:h-auto relative overflow-hidden summary-img-wrapper">
+                    <img src="https://images.pexels.com/photos/28559524/pexels-photo-28559524.jpeg" alt="Summary 104" class="absolute inset-0 w-full h-full object-cover summary-img">
+                    <div class="absolute inset-0 bg-primary/10 mix-blend-multiply"></div>
+                </div>
+                <div class="w-full md:w-1/2 p-10 md:p-16 flex flex-col justify-center summary-content">
+                    <h2 class="font-kufi font-bold text-5xl md:text-6xl text-primary mb-10 relative inline-block leading-tight">
+                        خلاصة المسألة
+                        <span class="absolute -bottom-4 right-0 w-32 h-2 bg-accent rounded-full"></span>
+                    </h2>
+                    <p class="font-naskh text-3xl md:text-4xl leading-[5rem] text-gray-600 text-right">
+                        سبب الخلاف هو الاختلاف في ميتة السمك هل هي داخلة تحت عموم التحريم أم لا، والراجح هو <span class="font-bold text-gray-900">القول ١</span> بأن دم السمك طاهر لأنه يجوز أكل ميتة البحر بلا ذكاة فدل أن دمها غير نجس.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- MAS'ALAH 105: SMALL AMOUNT OF BLOOD -->
+    <section class="min-h-screen bg-gray-50 py-24 flex items-center section-masalah">
+        <div class="container mx-auto px-6 lg:px-12">
+            <div class="mb-12 border-r-8 border-primary pr-8 masalah-header opacity-0 translate-x-10">
+                <h3 class="font-kufi font-bold text-4xl md:text-6xl text-primary leading-tight">
+                    مسألة (١٠٥) هل يعفى عن الدم القليل
+                </h3>
+            </div>
+            <div class="flex flex-col lg:flex-row gap-8 lg:gap-12 items-start">
+                <div class="w-full lg:w-[60%] space-y-10 order-2 lg:order-1">
+                    <div class="bg-white rounded-3xl p-10 shadow-lg border border-gray-100 masalah-card opacity-0 translate-y-10">
+                        <h4 class="font-kufi font-bold text-3xl md:text-4xl text-primary mb-8 border-b-2 pb-3 inline-block">الأقوال ونسبتها:</h4>
+                        <div class="font-naskh text-2xl md:text-3xl text-gray-700 leading-[4.5rem] space-y-8">
+                            <p><span class="font-bold text-gray-900">القول ١:</span> يعفى عن قليل الدماء (على خلاف في حد القليل) وهو قول جمهور العلماء.</p>
+                            <p><span class="font-bold text-gray-900">القول ٢:</span> قليل الدم وكثيره في الحكم سواء فلا يعفى عنه وهو قول الحسن البصري وسليمان التيمي.</p>
+                        </div>
+                    </div>
+                    <div class="bg-white rounded-3xl p-10 shadow-lg border border-gray-100 masalah-card opacity-0 translate-y-10">
+                        <h4 class="font-kufi font-bold text-3xl md:text-4xl text-primary mb-8 border-b-2 pb-3 inline-block">الأدلة:</h4>
+                        <div class="font-naskh text-2xl md:text-3xl text-gray-700 leading-[4.5rem] space-y-8">
+                            <div class="flex items-start gap-4">
+                                <span class="text-accent mt-2 text-3xl">✦</span>
+                                <p><span class="font-bold text-gray-900">القول ١:</span> قوله تعالى ﴿قُل لَّآ أَجِدُ فِي مَآ أُوحِيَ إِلَيَّ مُحَرَّمًا عَلَىٰ طَاعِمٍ يَطْعَمُهُۥٓ إِلَّآ أَن يَكُونَ مَيْتَةً أَوْ دَمًا مَّسْفُوحًا﴾ ورد الدم في الآية مقيدا بالمسفوح فيكون الدم المسفوح (الكثير) هو النجس فقط.</p>
+                            </div>
+                            <div class="flex items-start gap-4">
+                                <span class="text-accent mt-2 text-3xl">✦</span>
+                                <p><span class="font-bold text-gray-900">القول ٢:</span> قوله تعالى ﴿حُرِّمَتْ عَلَيْكُمُ الْمَيْتَةُ وَالدَّمُ﴾ هذا عام فيبقى على عمومه قليله وكثيره فكل ما هو نجس لعينه لا يتبعض.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="w-full lg:w-[40%] order-1 lg:order-2 sticky top-10 masalah-image opacity-0 scale-95">
+                    <div class="bg-white p-3 rounded-[2.5rem] shadow-2xl rotate-1 hover:rotate-0 transition-transform duration-500">
+                        <div class="relative overflow-hidden rounded-[2rem] aspect-[4/5] group">
+                            <img src="https://images.pexels.com/photos/4226924/pexels-photo-4226924.jpeg" alt="Blood Drops" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
+                            <div class="absolute inset-0 bg-gradient-to-t from-black/40 to-transparent opacity-60"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SUMMARY 105: SMALL AMOUNT OF BLOOD -->
+    <section class="min-h-screen flex items-center justify-center bg-gray-100 py-20 section-summary">
+        <div class="container mx-auto px-6">
+            <div class="bg-white rounded-[3rem] shadow-2xl overflow-hidden max-w-7xl mx-auto flex flex-col md:flex-row relative">
+                <div class="w-full md:w-1/2 h-96 md:h-auto relative overflow-hidden summary-img-wrapper">
+                    <img src="https://images.pexels.com/photos/4031504/pexels-photo-4031504.jpeg" alt="Summary 105" class="absolute inset-0 w-full h-full object-cover summary-img">
+                    <div class="absolute inset-0 bg-primary/10 mix-blend-multiply"></div>
+                </div>
+                <div class="w-full md:w-1/2 p-10 md:p-16 flex flex-col justify-center summary-content">
+                    <h2 class="font-kufi font-bold text-5xl md:text-6xl text-primary mb-10 relative inline-block leading-tight">
+                        خلاصة المسألة
+                        <span class="absolute -bottom-4 right-0 w-32 h-2 bg-accent rounded-full"></span>
+                    </h2>
+                    <p class="font-naskh text-3xl md:text-4xl leading-[5rem] text-gray-600 text-right">
+                        سبب الخلاف هو اختلافهم هل يقضى بالمقيد على المطلق أو بالمطلق على المقيد، والراجح هو <span class="font-bold text-gray-900">القول ١</span> بأنه يعفى عن قليل الدماء وذلك لما ورد من تقييد للدم بالمسفوح.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- MAS'ALAH 108: SPERM PURITY -->
+    <section class="min-h-screen bg-gray-50 py-24 flex items-center section-masalah">
+        <div class="container mx-auto px-6 lg:px-12">
+            <div class="mb-12 border-r-8 border-primary pr-8 masalah-header opacity-0 translate-x-10">
+                <h3 class="font-kufi font-bold text-4xl md:text-6xl text-primary leading-tight">
+                    مسألة (١٠٨) هل المني طاهر
+                </h3>
+            </div>
+            <div class="flex flex-col lg:flex-row gap-8 lg:gap-12 items-start">
+                <div class="w-full lg:w-[60%] space-y-10 order-2 lg:order-1">
+                    <div class="bg-white rounded-3xl p-10 shadow-lg border border-gray-100 masalah-card opacity-0 translate-y-10">
+                        <h4 class="font-kufi font-bold text-3xl md:text-4xl text-primary mb-8 border-b-2 pb-3 inline-block">الأقوال ونسبتها:</h4>
+                        <div class="font-naskh text-2xl md:text-3xl text-gray-700 leading-[4.5rem] space-y-8">
+                            <p><span class="font-bold text-gray-900">القول ١:</span> المني نجس وهو قول أبو حنيفة ومالك.</p>
+                            <p><span class="font-bold text-gray-900">القول ٢:</span> المني طاهر وهو قول الشافعي وأحمد وداود.</p>
+                        </div>
+                    </div>
+                    <div class="bg-white rounded-3xl p-10 shadow-lg border border-gray-100 masalah-card opacity-0 translate-y-10">
+                        <h4 class="font-kufi font-bold text-3xl md:text-4xl text-primary mb-8 border-b-2 pb-3 inline-block">الأدلة:</h4>
+                        <div class="font-naskh text-2xl md:text-3xl text-gray-700 leading-[4.5rem] space-y-8">
+                            <div class="flex items-start gap-4">
+                                <span class="text-accent mt-2 text-3xl">✦</span>
+                                <p><span class="font-bold text-gray-900">القول ١:</span> حديث عائشة رضي الله عنها قالت: (كنت أغسل ثوب رسول الله صلى الله عليه وسلم من المني فيخرج إلى الصلاة وإن فيه لبقع الماء).</p>
+                            </div>
+                            <div class="flex items-start gap-4">
+                                <span class="text-accent mt-2 text-3xl">✦</span>
+                                <p><span class="font-bold text-gray-900">القول ٢:</span> حديث عائشة رضي الله عنها قالت: (كنت أفرك المني من ثوب رسول الله صلى الله عليه وسلم ثم يصلي فيه).</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="w-full lg:w-[40%] order-1 lg:order-2 sticky top-10 masalah-image opacity-0 scale-95">
+                    <div class="bg-white p-3 rounded-[2.5rem] shadow-2xl rotate-1 hover:rotate-0 transition-transform duration-500">
+                        <div class="relative overflow-hidden rounded-[2rem] aspect-[4/5] group">
+                            <img src="https://images.pexels.com/photos/5982380/pexels-photo-5982380.jpeg" alt="Sperm Purity" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
+                            <div class="absolute inset-0 bg-gradient-to-t from-black/40 to-transparent opacity-60"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SUMMARY 108: SPERM PURITY -->
+    <section class="min-h-screen flex items-center justify-center bg-gray-100 py-20 section-summary">
+        <div class="container mx-auto px-6">
+            <div class="bg-white rounded-[3rem] shadow-2xl overflow-hidden max-w-7xl mx-auto flex flex-col md:flex-row relative">
+                <div class="w-full md:w-1/2 h-96 md:h-auto relative overflow-hidden summary-img-wrapper">
+                    <img src="https://images.pexels.com/photos/2280547/pexels-photo-2280547.jpeg" alt="Summary 108" class="absolute inset-0 w-full h-full object-cover summary-img">
+                    <div class="absolute inset-0 bg-primary/10 mix-blend-multiply"></div>
+                </div>
+                <div class="w-full md:w-1/2 p-10 md:p-16 flex flex-col justify-center summary-content">
+                    <h2 class="font-kufi font-bold text-5xl md:text-6xl text-primary mb-10 relative inline-block leading-tight">
+                        خلاصة المسألة
+                        <span class="absolute -bottom-4 right-0 w-32 h-2 bg-accent rounded-full"></span>
+                    </h2>
+                    <p class="font-naskh text-3xl md:text-4xl leading-[5rem] text-gray-600 text-right">
+                        سبب الخلاف الاضطراب في روايات حديث عائشة وهل يشبه المني بالأحداث أم بالفضلات الطاهرة، والراجح هو <span class="font-bold text-gray-900">القول ٢</span> بأن المني طاهر جمعا بين الأدلة وحملا لأحاديث القول الأول على الاستحباب.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ENDING -->
+    <section class="relative h-screen w-full flex flex-col justify-between overflow-hidden section-ending">
+        <div class="absolute inset-0 z-0">
+            <img src="https://images.unsplash.com/photo-1528127269322-539801943592?q=80&w=2070&auto=format&fit=crop" 
+                 alt="Green Rocky Island" class="w-full h-full object-cover ending-bg scale-110">
+            <div class="absolute inset-0 bg-black/10"></div>
+        </div>
+        <div class="flex-grow"></div>
+        <div class="relative z-10 flex justify-center items-center mb-20 md:mb-0">
+            <div class="bg-white/95 backdrop-blur-md px-16 py-8 md:px-24 md:py-10 rounded-[4rem] shadow-2xl ending-pill opacity-0 scale-50 transform hover:scale-105 transition duration-500">
+                <h2 class="font-kufi font-black text-5xl md:text-7xl text-primary-dark">
+                    تمت بحمد الله
+                </h2>
+            </div>
+        </div>
+        <div class="flex-grow"></div>
+        <div class="relative z-10 w-full bg-[#0e3a53] text-white py-6 md:py-8 mt-auto ending-footer translate-y-full">
+            <div class="container mx-auto px-6 flex flex-col md:flex-row items-center justify-between text-center md:text-right font-montserrat text-sm md:text-base gap-4">
+                <p class="order-2 md:order-1 dir-ltr"><span class="font-bold">.artgroup</span> All rights reserved 2025 ©</p>
+                <div class="flex gap-8 order-1 md:order-2 dir-ltr">
+                    <a href="#" class="hover:text-accent transition duration-300">Terms & Privacy</a>
+                    <a href="#" class="hover:text-accent transition duration-300">About Us</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SCRIPTS -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+    <script src="https://unpkg.com/@studio-freight/lenis@1.0.42/dist/lenis.min.js"></script>
+
+    <script>
+        // 1. Initialize Smooth Scroll
+        const lenis = new Lenis({
+            duration: 1.2,
+            easing: (t) => Math.min(1, 1.001 - Math.pow(2, -10 * t)),
+            direction: 'vertical',
+            gestureDirection: 'vertical',
+            smooth: true,
+            mouseMultiplier: 1,
+            smoothTouch: false,
+            touchMultiplier: 2,
+        });
+        function raf(time) {
+            lenis.raf(time);
+            requestAnimationFrame(raf);
+        }
+        requestAnimationFrame(raf);
+        gsap.registerPlugin(ScrollTrigger);
+
+        // 2. Animations
+        const tlHero = gsap.timeline();
+        tlHero.to(".hero-bg", { scale: 1.0, duration: 10, ease: "power1.inOut" }, 0);
+        tlHero.to(".hero-anim", { y: 0, opacity: 1, duration: 1.5, stagger: 0.3, ease: "power3.out" }, 0.5);
+
+        // Profile Sequence
+        const tlProfile = gsap.timeline({
+            scrollTrigger: { trigger: ".section-profile", start: "top 60%" }
+        });
+        tlProfile.to(".profile-image-anim", { y: 0, opacity: 1, duration: 1.2, ease: "back.out(1.7)" });
+        tlProfile.to(".profile-text-anim", { y: 0, opacity: 1, duration: 1, stagger: 0.3, ease: "power3.out" }, "-=0.4");
+
+        // Chapter Opening (Generalized for both chapters)
+        gsap.utils.toArray('.section-chapter').forEach(section => {
+            const tlChapter = gsap.timeline({
+                scrollTrigger: { trigger: section, start: "top center", end: "bottom top", scrub: true }
+            });
+            tlChapter.to(section.querySelector(".chapter-bg"), { y: 100, ease: "none" });
+            
+            gsap.to(section.querySelector(".chapter-title"), {
+                scrollTrigger: { trigger: section, start: "top 60%" },
+                opacity: 1, scale: 1, duration: 1, ease: "power4.out"
+            });
+            gsap.to(section.querySelector(".chapter-line"), {
+                scrollTrigger: { trigger: section, start: "top 60%" },
+                width: "30%", duration: 1.2, delay: 0.5, ease: "power2.out"
+            });
+        });
+
+        // DYNAMIC MAS'ALAH ANIMATIONS (Loop through all sections)
+        gsap.utils.toArray('.section-masalah').forEach(section => {
+            // Header
+            gsap.to(section.querySelector('.masalah-header'), {
+                scrollTrigger: { trigger: section, start: "top 75%" },
+                x: 0, opacity: 1, duration: 1, ease: "power3.out"
+            });
+            // Cards
+            gsap.to(section.querySelectorAll('.masalah-card'), {
+                scrollTrigger: { trigger: section, start: "top 60%" },
+                y: 0, opacity: 1, duration: 0.8, stagger: 0.2, ease: "power3.out"
+            });
+            // Image
+            gsap.to(section.querySelector('.masalah-image'), {
+                scrollTrigger: { trigger: section, start: "top 60%" },
+                scale: 1, opacity: 1, duration: 1.2, ease: "elastic.out(1, 0.7)"
+            });
+        });
+
+        // DYNAMIC SUMMARY ANIMATIONS (Loop through all summaries)
+        gsap.utils.toArray('.section-summary').forEach(section => {
+            gsap.from(section.querySelector('.summary-content'), {
+                scrollTrigger: { trigger: section, start: "top 70%" },
+                x: -50, opacity: 0, duration: 1, ease: "power3.out"
+            });
+            gsap.from(section.querySelector('.summary-img'), {
+                scrollTrigger: { trigger: section, start: "top 70%" },
+                scale: 1.2, duration: 1.5, ease: "power2.out"
+            });
+        });
+
+        // Ending
+        gsap.to(".ending-pill", {
+            scrollTrigger: { trigger: ".section-ending", start: "top 60%" },
+            scale: 1, opacity: 1, duration: 1.2, ease: "elastic.out(1, 0.6)"
+        });
+        gsap.to(".ending-bg", {
+            scrollTrigger: { trigger: ".section-ending", start: "top bottom", scrub: true },
+            y: 50, scale: 1.0
+        });
+        gsap.to(".ending-footer", {
+            scrollTrigger: { trigger: ".section-ending", start: "bottom bottom" },
+            y: 0, duration: 0.8, ease: "power3.out"
+        });
+    </script>
+</body>
+</html>
